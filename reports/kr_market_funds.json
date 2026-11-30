@@ -1,18 +1,18 @@
 {
- "as_of": "2026-11-26",
+ "as_of": "2026-11-27",
  "signal": {
   "status": "neutral",
   "label": "⚪ 중립",
-  "deposit": 851020.5,
-  "deposit_delta": 15913.5,
+  "deposit": 861538.4,
+  "deposit_delta": 10517.900000000023,
   "down_streak": 0,
-  "deposit_drop_pct": -39.1,
-  "uncl": 10044.4,
+  "deposit_drop_pct": -38.3,
+  "uncl": 10749.3,
   "uncl_peak": 11051.0,
-  "uncl_drop_pct": -9.1,
-  "bandae": 60.2,
+  "uncl_drop_pct": -2.7,
+  "bandae": 229.9,
   "bandae_peak_10d": 284.5,
-  "bandae_pct": 0.5993389351280316,
+  "bandae_pct": 2.1387439182086276,
   "bandae_climax_passed": false,
   "bandae_record_60d": false,
   "bandae_near_record": false,
@@ -24,16 +24,6 @@
   "credit_drop_pct": -34.2
  },
  "history": [
-  {
-   "date": "2026-07-16",
-   "bandae": 148.2,
-   "bandae_pct": 1.3,
-   "credit": 333624.0,
-   "deposit": 1080819.0,
-   "futs": 507671.0,
-   "kospi": 6820.6,
-   "uncl": 11446.0
-  },
   {
    "date": "2026-07-20",
    "bandae": 528.4,
@@ -908,20 +898,28 @@
    "date": "2026-11-25",
    "bandae": 84.0,
    "bandae_pct": 0.8,
+   "credit": 254123.0,
    "deposit": 835107.0,
    "futs": 316081.0,
-   "uncl": 10084.0,
-   "credit": 254123.0,
-   "kospi": 4697.51
+   "kospi": 4697.51,
+   "uncl": 10084.0
   },
   {
    "date": "2026-11-26",
+   "bandae": 60.2,
+   "bandae_pct": 0.6,
    "deposit": 851020.5,
    "futs": 301718.6,
-   "uncl": 10044.4,
-   "bandae": 60.2,
-   "bandae_pct": 0.6
+   "uncl": 10044.4
+  },
+  {
+   "date": "2026-11-27",
+   "deposit": 861538.4,
+   "futs": 296535.8,
+   "uncl": 10749.3,
+   "bandae": 229.9,
+   "bandae_pct": 2.1
   }
  ],
- "fetched_at": "2026-11-27T15:40:08"
+ "fetched_at": "2026-11-30T15:10:11"
 }
