@@ -1,39 +1,29 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "signal": {
   "status": "neutral",
   "label": "⚪ 중립",
-  "deposit": 876794.3,
-  "deposit_delta": 15256.300000000047,
+  "deposit": 893956.5,
+  "deposit_delta": 17162.5,
   "down_streak": 0,
-  "deposit_drop_pct": -37.2,
-  "uncl": 9502.0,
+  "deposit_drop_pct": -36.0,
+  "uncl": 9956.3,
   "uncl_peak": 11051.0,
-  "uncl_drop_pct": -14.0,
-  "bandae": 45.7,
+  "uncl_drop_pct": -9.9,
+  "bandae": 26.5,
   "bandae_peak_10d": 284.5,
-  "bandae_pct": 0.4809513786571249,
+  "bandae_pct": 0.2661631328907325,
   "bandae_climax_passed": false,
   "bandae_record_60d": false,
   "bandae_near_record": false,
   "bandae_record_bar": null,
   "climax": null,
   "climax_spike": null,
-  "credit": 249891.0,
+  "credit": 247624.0,
   "credit_peak": 386328.0,
-  "credit_drop_pct": -35.3
+  "credit_drop_pct": -35.9
  },
  "history": [
-  {
-   "date": "2026-07-21",
-   "bandae": 596.0,
-   "bandae_pct": 5.6,
-   "credit": 335584.0,
-   "deposit": 1066930.0,
-   "futs": 468938.0,
-   "kospi": 6747.95,
-   "uncl": 10579.0
-  },
   {
    "date": "2026-07-22",
    "bandae": 149.2,
@@ -898,30 +888,40 @@
    "date": "2026-11-26",
    "bandae": 60.2,
    "bandae_pct": 0.6,
+   "credit": 250435.0,
    "deposit": 851021.0,
    "futs": 301719.0,
-   "uncl": 10044.0,
-   "credit": 250435.0,
-   "kospi": 4711.21
+   "kospi": 4711.21,
+   "uncl": 10044.0
   },
   {
    "date": "2026-11-27",
    "bandae": 229.9,
    "bandae_pct": 2.1,
+   "credit": 249891.0,
    "deposit": 861538.0,
    "futs": 296536.0,
-   "uncl": 10749.0,
-   "credit": 249891.0,
-   "kospi": 4915.68
+   "kospi": 4915.68,
+   "uncl": 10749.0
   },
   {
    "date": "2026-11-30",
-   "deposit": 876794.3,
-   "futs": 300945.8,
-   "uncl": 9502.0,
    "bandae": 45.7,
-   "bandae_pct": 0.5
+   "bandae_pct": 0.5,
+   "deposit": 876794.0,
+   "futs": 300946.0,
+   "uncl": 9502.0,
+   "credit": 247624.0,
+   "kospi": 5221.17
+  },
+  {
+   "date": "2026-12-01",
+   "deposit": 893956.5,
+   "futs": 309626.8,
+   "uncl": 9956.3,
+   "bandae": 26.5,
+   "bandae_pct": 0.3
   }
  ],
- "fetched_at": "2026-12-01T15:10:11"
+ "fetched_at": "2026-12-02T15:10:11"
 }
