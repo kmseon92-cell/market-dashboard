@@ -1,24 +1,24 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 27487.5,
-      "change": 72.5,
-      "pct": 0.26
+      "price": 27494.75,
+      "change": 79.75,
+      "pct": 0.29
     },
     "CL=F": {
-      "price": 86.88,
-      "change": -0.11,
-      "pct": -0.13
+      "price": 86.93,
+      "change": -0.06,
+      "pct": -0.07
     },
     "JPY=X": {
-      "price": 160.77,
-      "change": -0.05,
-      "pct": -0.0311
+      "price": 160.79,
+      "change": -0.03,
+      "pct": -0.0187
     },
     "^TNX": {
-      "price": 5.08,
-      "change": 0.004,
-      "pct": 0.0788
+      "price": 5.078,
+      "change": 0.002,
+      "pct": 0.0394
     },
     "^TYX": {
       "price": 5.425,
@@ -26,23 +26,29 @@
       "pct": 0.0
     },
     "DX-Y.NYB": {
-      "price": 104.957,
-      "change": 0.121,
-      "pct": 0.12
+      "price": 104.99,
+      "change": 0.154,
+      "pct": 0.15
     },
     "^VIX": {
       "price": 18.38,
       "change": -0.88,
       "pct": -4.57
+    },
+    "^TWII": {
+      "price": 41849.73,
+      "change": 597.72,
+      "pct": 1.4489,
+      "as_of": "2026-12-03",
+      "time": "11:18:00",
+      "fetched_at": "2026-12-03T12:18:09+09:00"
     }
   },
-  "errors": [
-    "^TWII: twse: URLError: <urlopen error [Errno 54] Connection reset by peer>"
-  ],
-  "fetched_at": "2026-12-03T12:12:58+09:00",
+  "errors": [],
+  "fetched_at": "2026-12-03T12:18:09+09:00",
   "jpy_carry": {
-    "peak_3mo": 160.77,
-    "warn_level": 155.95,
+    "peak_3mo": 160.79,
+    "warn_level": 155.97,
     "drop_pct": 0.0,
     "warning": false
   }
