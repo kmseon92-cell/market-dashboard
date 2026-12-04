@@ -1,153 +1,161 @@
-<!-- updated: 2026-12-04 06:30 -->
+<!-- updated: 2026-12-05 06:30 -->
 🇺🇸 <b>미국 주식 데일리 스캔</b>
-📅 2026-12-04
+📅 2026-12-05
 ━━━━━━━━━━━━━━━
-다우 -0.21% | 나스닥 +0.33% | S&P500 +0.05% | 러셀2000 -0.09% | 필반도체 +3.92% | WTI $84.26 | 환율 1,319원
+다우 -0.78% | 나스닥 -2.39% | S&P500 -1.48% | 러셀2000 -0.22% | 필반도체 -6.45% | WTI $83.02 | 환율 1,317원
 
-📈 <b>52주 신고가 (44종목)</b>
+📈 <b>52주 신고가 (62종목)</b>
+
+<b>〈헬스케어〉</b>
+  <b>AMGN</b> AMGEN Inc
+    $485.35 (+1.6%) | $262.5B
+  <b>ARGX</b> Argen X SE ADR
+    $1,187.72 (-0.6%) | $74.7B
+  <b>ASND</b> Ascendis Pharma A/S
+    $281.26 (+0.3%) | $18.4B
+  <b>BIIB</b> Biogen Inc
+    $301.54 (-2.2%) | $44.6B
+  <b>DGX</b> Quest Diagnostics Inc
+    $270.37 (+2.2%) | $29.8B
+  <b>ELAN</b> Elanco Animal Health Inc
+    $27.61 (+1.2%) | $13.8B
+  <b>EW</b> Edwards Lifesciences Corp
+    $107.67 (+2.6%) | $61.9B
+  <b>LH</b> Labcorp Holdings Inc
+    $381.83 (+1.4%) | $31.0B
+  <b>ONC</b> BeOne Medicines Ltd ADR
+    $451.11 (+2.8%) | $47.5B
+  <b>REGN</b> Regeneron Pharmaceuticals Inc
+    $1,018.84 (+1.7%) | $105.4B
+  <b>RPRX</b> Royalty Pharma plc
+    $72.76 (+0.6%) | $41.7B
+  <b>TAK</b> Takeda Pharmaceutical Co ADR
+    $23.12 (+2.1%) | $73.9B
+  <b>TGTX</b> TG Therapeutics Inc
+    $70.48 (+0.0%) | $10.7B
+  <b>WAT</b> Waters Corp
+    $486.44 (+0.5%) | $47.8B
 
 <b>〈기술〉</b>
-  <b>ANT</b> Anthropic PBC 🔥
-    $120.89 (+8.2%) | $1.6T
-  <b>PANW</b> Palo Alto Networks Inc 🔥
-    $461.91 (+14.2%) | $379.2B
+  <b>ANT</b> Anthropic PBC
+    $126.04 (+4.1%) | $1.7T
+  <b>ADP</b> Automatic Data Processing Inc
+    $319.85 (+1.5%) | $126.3B
   <b>CACI</b> Caci International Inc
-    $705.31 (+3.9%) | $15.7B
+    $713.57 (+1.2%) | $15.8B
   <b>CDW</b> CDW Corp
-    $181.21 (+4.6%) | $22.6B
-  <b>FROG</b> JFrog Ltd
-    $119.14 (+2.1%) | $14.8B
+    $183.99 (+1.5%) | $23.0B
+  <b>CHYM</b> Chime Financial Inc
+    $35.24 (-0.8%) | $13.3B
+  <b>DOCU</b> DocuSign Inc 🔥
+    $88.28 (+15.1%) | $16.5B
   <b>GEN</b> Gen Digital Inc
-    $31.32 (-0.4%) | $18.6B
+    $32.27 (+3.0%) | $19.1B
+  <b>MANH</b> Manhattan Associates Inc
+    $257.15 (+0.2%) | $14.9B
   <b>MSI</b> Motorola Solutions Inc
-    $565.67 (+1.0%) | $93.5B
-  <b>NET</b> Cloudflare Inc 🔥
-    $373.65 (+13.2%) | $133.0B
-  <b>NTSK</b> Netskope Inc 🔥
-    $37.03 (+30.8%) | $15.1B
-  <b>OKTA</b> Okta Inc 🔥
-    $231.97 (+10.3%) | $40.5B
+    $566.97 (+0.2%) | $93.7B
+  <b>NTSK</b> Netskope Inc
+    $36.91 (-0.3%) | $15.4B
   <b>PCOR</b> Procore Technologies Inc
-    $81.31 (+0.8%) | $12.2B
-  <b>SAIL</b> Sailpoint Inc 🔥
-    $27.46 (+17.6%) | $15.7B
-  <b>ZS</b> Zscaler Inc 🔥
-    $302.75 (+14.3%) | $49.7B
+    $80.95 (-0.4%) | $12.1B
+  <b>S</b> SentinelOne Inc 🔥
+    $31.89 (+20.0%) | $11.1B
+  <b>VRSN</b> Verisign Inc
+    $337.27 (+3.3%) | $30.2B
 
 <b>〈필수소비재〉</b>
   <b>COST</b> Costco Wholesale Corp
-    $1,095.48 (+0.5%) | $485.4B
+    $1,105.04 (+0.9%) | $489.7B
   <b>PG</b> Procter & Gamble Co
-    $175.15 (+0.5%) | $406.0B
+    $175.88 (+0.4%) | $407.6B
   <b>CCEP</b> Coca-Cola Europacific Partners Plc
-    $121.00 (+2.1%) | $53.1B
+    $121.01 (+0.0%) | $53.1B
+  <b>COKE</b> Coca-Cola Consolidated Inc
+    $221.54 (+0.2%) | $14.8B
   <b>DEO</b> Diageo plc ADR
-    $104.19 (+0.6%) | $58.0B
+    $105.04 (+0.8%) | $58.4B
+  <b>SJM</b> J.M. Smucker Co
+    $136.16 (+2.7%) | $14.6B
   <b>TGT</b> Target Corp
-    $175.95 (-0.2%) | $79.7B
+    $176.84 (+0.5%) | $80.1B
   <b>USFD</b> US Foods Holding Corp
-    $113.43 (+1.2%) | $24.4B
+    $114.16 (+0.6%) | $24.5B
 
 <b>〈부동산〉</b>
   <b>AHR</b> American Healthcare REIT Inc
-    $60.65 (+2.2%) | $14.2B
+    $61.99 (+2.2%) | $14.5B
   <b>JAN</b> Janus Living Inc
-    $35.00 (+2.9%) | $11.8B
+    $35.20 (+0.6%) | $11.8B
 
-<b>〈소재〉</b>
-  <b>APD</b> Air Products & Chemicals Inc
-    $323.63 (+0.8%) | $72.1B
-  <b>DD</b> DuPont de Nemours Inc
-    $160.27 (+2.2%) | $21.2B
+<b>〈금융〉</b>
+  <b>AJG</b> Arthur J. Gallagher & Co
+    $290.77 (+1.1%) | $74.5B
+  <b>IBN</b> ICICI Bank Ltd ADR
+    $37.42 (+2.1%) | $134.4B
+  <b>MRSH</b> Marsh
+    $215.28 (+0.8%) | $102.4B
+  <b>WTW</b> Willis Towers Watson Public Limited Co
+    $355.53 (+0.7%) | $32.8B
 
-<b>〈헬스케어〉</b>
-  <b>ARGX</b> Argen X SE ADR
-    $1,195.23 (+4.3%) | $75.2B
-  <b>ASND</b> Ascendis Pharma A/S
-    $280.50 (-0.0%) | $18.4B
-  <b>BIIB</b> Biogen Inc 🔥
-    $308.25 (+18.7%) | $45.6B
-  <b>GMAB</b> Genmab ADR
-    $59.94 (+1.8%) | $37.0B
-  <b>KYMR</b> Kymera Therapeutics Inc
-    $178.72 (+0.3%) | $15.3B
-  <b>ONC</b> BeOne Medicines Ltd ADR
-    $439.14 (+0.6%) | $46.2B
-  <b>ROIV</b> Roivant Sciences Ltd
-    $47.19 (+1.1%) | $34.2B
-  <b>RPRX</b> Royalty Pharma plc
-    $72.30 (+0.4%) | $41.5B
-  <b>SNY</b> Sanofi ADR
-    $54.12 (-1.0%) | $129.0B
+<b>〈산업재〉</b>
+  <b>ALLE</b> Allegion plc
+    $192.37 (-0.2%) | $16.2B
+  <b>MAS</b> Masco Corp
+    $87.93 (+1.1%) | $16.9B
+  <b>VLTO</b> Veralto Corp
+    $120.33 (+0.5%) | $29.3B
 
 <b>〈유틸리티〉</b>
   <b>AWK</b> American Water Works Co Inc
-    $155.28 (+1.2%) | $30.9B
+    $157.04 (+1.1%) | $31.3B
   <b>OGE</b> Oge Energy Corp
-    $52.09 (+0.4%) | $10.8B
+    $52.08 (-0.0%) | $10.8B
+  <b>SONN</b> Southern Company
+    $51.92 (+0.3%) | $112.3B
+  <b>WEC</b> WEC Energy Group Inc
+    $119.32 (-0.0%) | $39.3B
   <b>WTRG</b> Essential Utilities Inc
-    $46.89 (+1.3%) | $13.4B
-
-<b>〈산업재〉</b>
-  <b>EMR</b> Emerson Electric Co
-    $169.50 (+1.0%) | $93.0B
-  <b>EXPD</b> Expeditors International Of Washington Inc
-    $207.94 (+0.3%) | $26.9B
-  <b>ITT</b> ITT Inc
-    $232.93 (+1.5%) | $20.8B
-  <b>NDSN</b> Nordson Corp
-    $338.49 (+1.4%) | $18.9B
-  <b>R</b> Ryder System Inc
-    $302.12 (-0.2%) | $11.6B
+    $47.57 (+1.4%) | $13.6B
 
 <b>〈경기소비재〉</b>
-  <b>IHG</b> Intercontinental Hotels Group ADR
-    $180.79 (+1.3%) | $26.2B
+  <b>BBY</b> Best Buy Co Inc
+    $105.61 (+1.1%) | $22.0B
+  <b>DRI</b> Darden Restaurants Inc
+    $243.13 (-0.3%) | $27.5B
   <b>LTH</b> Life Time Group Holdings Inc
-    $49.62 (+2.3%) | $11.1B
+    $49.56 (-0.1%) | $11.1B
   <b>SN</b> SharkNinja Inc
-    $257.99 (+0.8%) | $36.4B
+    $262.71 (+1.8%) | $37.0B
+  <b>YUM</b> Yum Brands Inc
+    $168.60 (+1.0%) | $45.2B
+
+<b>〈소재〉</b>
+  <b>DD</b> DuPont de Nemours Inc
+    $160.72 (+0.3%) | $21.3B
+
+<b>〈커뮤니케이션〉</b>
+  <b>FWONA</b> Liberty Media Corp
+    $106.80 (+0.9%) | $27.7B
+  <b>LLYVA</b> Liberty Live Holdings Inc
+    $111.93 (+0.8%) | $10.4B
+  <b>LLYVK</b> Liberty Live Holdings Inc
+    $114.29 (+0.9%) | $10.4B
+  <b>OMC</b> Omnicom Group Inc
+    $93.47 (+1.3%) | $25.5B
+  <b>SIRI</b> Sirius XM Holdings Inc
+    $33.60 (+0.7%) | $11.3B
+  <b>SPOT</b> Spotify Technology SA
+    $630.52 (+0.1%) | $129.8B
 
 <b>〈에너지〉</b>
   <b>PBA</b> Pembina Pipeline Corp
-    $51.61 (-0.3%) | $30.0B
+    $51.87 (+0.5%) | $30.2B
 
-🚀 <b>8% 이상 급등 (16종목)</b>
+🚀 <b>8% 이상 급등 (1종목)</b>
 
 <b>〈기술〉</b>
-  <b>CRWD</b> Crowdstrike Holdings Inc
-    $271.62 (+13.5%) | $279.9B
-  <b>IBM</b> International Business Machines Corp
-    $274.67 (+8.7%) | $259.6B
-  <b>CHKP</b> Check Point Software Technologies Ltd
-    $176.28 (+8.3%) | $18.0B
-  <b>ENTG</b> Entegris Inc
-    $170.78 (+11.1%) | $26.1B
-  <b>FFIV</b> F5 Inc
-    $391.90 (+18.1%) | $22.3B
   <b>FTNT</b> Fortinet Inc
-    $164.58 (+11.3%) | $120.9B
-  <b>IONQ</b> IonQ Inc
-    $34.64 (+20.3%) | $15.0B
-  <b>LSCC</b> Lattice Semiconductor Corp
-    $143.87 (+18.0%) | $20.5B
-  <b>MCHP</b> Microchip Technology Inc
-    $66.83 (+8.1%) | $36.4B
-  <b>NBIS</b> Nebius Group NV
-    $114.92 (+12.3%) | $33.7B
-  <b>NXPI</b> NXP Semiconductors NV
-    $286.82 (+8.8%) | $72.3B
-  <b>QNT</b> Quantinuum Inc
-    $56.15 (+27.6%) | $14.9B
-  <b>RBRK</b> Rubrik Inc
-    $118.74 (+16.4%) | $24.6B
-  <b>SNDK</b> Sandisk Corp
-    $101.18 (+12.3%) | $115.2B
-
-<b>〈산업재〉</b>
-  <b>BAH</b> Booz Allen Hamilton Holding Corp
-    $98.06 (+11.3%) | $11.6B
-  <b>CRS</b> Carpenter Technology Corp
-    $321.89 (+8.3%) | $15.9B
+    $178.25 (+8.3%) | $131.0B
 
 
