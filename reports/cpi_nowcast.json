@@ -15,8 +15,34 @@
     "source_updated": "2026-12-03 00:00"
   },
   "consensus": {
-    "cpi": null,
-    "core_cpi": null
+    "cpi": {
+      "latest_release": null,
+      "next_release": {
+        "forecast": 0.0,
+        "previous": 0.4,
+        "actual": null,
+        "forecast_mom": null,
+        "previous_mom": null,
+        "actual_mom": null,
+        "occurrence_time": "2026-12-10T08:30:00-05:00",
+        "reference_period": "Nov",
+        "source": "nasdaq"
+      }
+    },
+    "core_cpi": {
+      "latest_release": null,
+      "next_release": {
+        "forecast": 0.2,
+        "previous": 0.3,
+        "actual": null,
+        "forecast_mom": null,
+        "previous_mom": null,
+        "actual_mom": null,
+        "occurrence_time": "2026-12-10T08:30:00-05:00",
+        "reference_period": "Nov",
+        "source": "nasdaq"
+      }
+    }
   },
   "consensus_feed_ok": true,
   "history": [
@@ -191,5 +217,5 @@
       "core_yoy": null
     }
   ],
-  "fetched_at": "2026-12-04T13:00:45"
+  "fetched_at": "2026-12-04T19:00:29"
 }
