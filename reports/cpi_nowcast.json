@@ -18,11 +18,11 @@
     "cpi": {
       "latest_release": null,
       "next_release": {
-        "forecast": 0.0,
-        "previous": 0.4,
+        "forecast": 3.7,
+        "previous": 3.7,
         "actual": null,
-        "forecast_mom": null,
-        "previous_mom": null,
+        "forecast_mom": -0.1,
+        "previous_mom": 0.4,
         "actual_mom": null,
         "occurrence_time": "2026-12-10T08:30:00-05:00",
         "reference_period": "Nov",
@@ -32,11 +32,11 @@
     "core_cpi": {
       "latest_release": null,
       "next_release": {
-        "forecast": 0.2,
-        "previous": 0.3,
+        "forecast": 2.9,
+        "previous": 2.6,
         "actual": null,
-        "forecast_mom": null,
-        "previous_mom": null,
+        "forecast_mom": 0.2,
+        "previous_mom": 0.3,
         "actual_mom": null,
         "occurrence_time": "2026-12-10T08:30:00-05:00",
         "reference_period": "Nov",
@@ -217,5 +217,5 @@
       "core_yoy": null
     }
   ],
-  "fetched_at": "2026-12-05T19:00:23"
+  "fetched_at": "2026-12-06T07:00:25"
 }
