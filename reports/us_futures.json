@@ -1,34 +1,34 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 26692.25,
-      "change": 201.5,
-      "pct": 0.76
+      "price": 26694.0,
+      "change": 203.25,
+      "pct": 0.77
     },
     "CL=F": {
-      "price": 81.45,
-      "change": -0.14,
-      "pct": -0.17
+      "price": 81.58,
+      "change": -0.01,
+      "pct": -0.01
     },
     "JPY=X": {
-      "price": 160.46,
-      "change": 0.11,
-      "pct": 0.07
+      "price": 160.49,
+      "change": 0.14,
+      "pct": 0.09
     },
     "^TNX": {
-      "price": 5.006,
-      "change": 0.002,
-      "pct": 0.04
+      "price": 5.008,
+      "change": 0.004,
+      "pct": 0.0799
     },
     "^TYX": {
-      "price": 5.364,
-      "change": -0.003,
-      "pct": -0.0469
+      "price": 5.365,
+      "change": -0.002,
+      "pct": -0.0313
     },
     "DX-Y.NYB": {
-      "price": 104.702,
-      "change": 0.058,
-      "pct": 0.06
+      "price": 104.7,
+      "change": 0.056,
+      "pct": 0.05
     },
     "^VIX": {
       "price": 23.26,
@@ -41,15 +41,15 @@
       "pct": 0.2328,
       "as_of": "2026-12-08",
       "time": "13:33:00",
-      "fetched_at": "2026-12-08T16:45:41+09:00"
+      "fetched_at": "2026-12-08T16:50:47+09:00"
     }
   },
   "errors": [],
-  "fetched_at": "2026-12-08T16:45:41+09:00",
+  "fetched_at": "2026-12-08T16:50:47+09:00",
   "jpy_carry": {
     "peak_3mo": 160.93,
     "warn_level": 156.11,
-    "drop_pct": -0.3,
+    "drop_pct": -0.28,
     "warning": false
   }
 }
