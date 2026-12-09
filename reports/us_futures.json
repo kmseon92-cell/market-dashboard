@@ -1,19 +1,19 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 26486.5,
-      "change": -226.5,
-      "pct": -0.85
+      "price": 26474.5,
+      "change": -238.5,
+      "pct": -0.89
     },
     "CL=F": {
-      "price": 82.74,
-      "change": 0.45,
-      "pct": 0.55
+      "price": 82.77,
+      "change": 0.48,
+      "pct": 0.58
     },
     "JPY=X": {
-      "price": 161.23,
-      "change": 0.48,
-      "pct": 0.3
+      "price": 161.17,
+      "change": 0.42,
+      "pct": 0.26
     },
     "^TNX": {
       "price": 4.991,
@@ -36,17 +36,17 @@
       "pct": -0.8813,
       "as_of": "2026-12-09",
       "time": "13:33:00",
-      "fetched_at": "2026-12-09T16:52:13+09:00"
+      "fetched_at": "2026-12-09T16:57:17+09:00"
     }
   },
   "errors": [
     "DX-Y.NYB: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
     "DX-Y.NYB: investing: https://uk.investing.com/indices/usdollar: HTTPError: HTTP Error 403: Forbidden"
   ],
-  "fetched_at": "2026-12-09T16:52:13+09:00",
+  "fetched_at": "2026-12-09T16:57:17+09:00",
   "jpy_carry": {
-    "peak_3mo": 161.23,
-    "warn_level": 156.39,
+    "peak_3mo": 161.17,
+    "warn_level": 156.33,
     "drop_pct": 0.0,
     "warning": false
   }
