@@ -1,39 +1,29 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "signal": {
   "status": "outflow",
-  "label": "📉 자금 이탈 지속 (1일 연속 감소)",
-  "deposit": 913258.8,
-  "deposit_delta": -10981.199999999953,
-  "down_streak": 0,
-  "deposit_drop_pct": -34.6,
-  "uncl": 9705.2,
-  "uncl_peak": 10762.0,
-  "uncl_drop_pct": -9.8,
-  "bandae": 35.9,
+  "label": "📉 자금 이탈 지속 (2일 연속 감소)",
+  "deposit": 903079.8,
+  "deposit_delta": -10179.199999999953,
+  "down_streak": 1,
+  "deposit_drop_pct": -35.4,
+  "uncl": 9519.1,
+  "uncl_peak": 10749.0,
+  "uncl_drop_pct": -11.4,
+  "bandae": 206.2,
   "bandae_peak_10d": 229.9,
-  "bandae_pct": 0.3699047933066809,
+  "bandae_pct": 2.166171171644378,
   "bandae_climax_passed": false,
   "bandae_record_60d": false,
   "bandae_near_record": false,
   "bandae_record_bar": null,
   "climax": null,
   "climax_spike": null,
-  "credit": 246115.0,
+  "credit": 248461.0,
   "credit_peak": 386328.0,
-  "credit_drop_pct": -36.3
+  "credit_drop_pct": -35.7
  },
  "history": [
-  {
-   "date": "2026-07-29",
-   "bandae": 611.3,
-   "bandae_pct": 5.1,
-   "credit": 329950.0,
-   "deposit": 1095926.0,
-   "futs": 452024.0,
-   "kospi": 5663.24,
-   "uncl": 12000.0
-  },
   {
    "date": "2026-07-30",
    "bandae": 1037.9,
@@ -908,20 +898,30 @@
    "date": "2026-12-07",
    "bandae": 19.7,
    "bandae_pct": 0.2,
+   "credit": 246115.0,
    "deposit": 924240.0,
    "futs": 310458.0,
-   "uncl": 8680.0,
-   "credit": 246115.0,
-   "kospi": 5223.94
+   "kospi": 5223.94,
+   "uncl": 8680.0
   },
   {
    "date": "2026-12-08",
-   "deposit": 913258.8,
-   "futs": 306364.3,
-   "uncl": 9705.2,
    "bandae": 35.9,
-   "bandae_pct": 0.4
+   "bandae_pct": 0.4,
+   "deposit": 913259.0,
+   "futs": 306364.0,
+   "uncl": 9705.0,
+   "credit": 248461.0,
+   "kospi": 5328.41
+  },
+  {
+   "date": "2026-12-09",
+   "deposit": 903079.8,
+   "futs": 307723.3,
+   "uncl": 9519.1,
+   "bandae": 206.2,
+   "bandae_pct": 2.2
   }
  ],
- "fetched_at": "2026-12-09T15:10:05"
+ "fetched_at": "2026-12-10T15:10:07"
 }
