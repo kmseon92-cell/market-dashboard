@@ -1,14 +1,29 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 27000.5,
-      "change": 116.25,
-      "pct": 0.43
+      "price": 27008.75,
+      "change": 124.5,
+      "pct": 0.46
+    },
+    "CL=F": {
+      "price": 82.22,
+      "change": 0.21,
+      "pct": 0.26
+    },
+    "JPY=X": {
+      "price": 161.09,
+      "change": 0.07,
+      "pct": 0.04
     },
     "^TNX": {
-      "price": 4.963,
-      "change": 0.026,
-      "pct": 0.5266
+      "price": 4.967,
+      "change": 0.03,
+      "pct": 0.6077
+    },
+    "^TYX": {
+      "price": 5.335,
+      "change": 0.023,
+      "pct": 0.3438
     },
     "DX-Y.NYB": {
       "price": 104.653,
@@ -26,16 +41,15 @@
       "pct": 0.0,
       "as_of": "2026-12-10",
       "time": "07:50:00",
-      "fetched_at": "2026-12-10T09:22:01+09:00"
+      "fetched_at": "2026-12-10T09:27:05+09:00"
     }
   },
-  "errors": [
-    "CL=F: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "CL=F: investing: https://uk.investing.com/commodities/crude-oil: HTTPError: HTTP Error 403: Forbidden",
-    "JPY=X: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "JPY=X: investing: https://uk.investing.com/currencies/usd-jpy: HTTPError: HTTP Error 403: Forbidden",
-    "^TYX: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "^TYX: investing: https://uk.investing.com/rates-bonds/u.s.-30-year-bond-yield: HTTPError: HTTP Error 403: Forbidden"
-  ],
-  "fetched_at": "2026-12-10T09:22:01+09:00"
+  "errors": [],
+  "fetched_at": "2026-12-10T09:27:05+09:00",
+  "jpy_carry": {
+    "peak_3mo": 161.09,
+    "warn_level": 156.26,
+    "drop_pct": 0.0,
+    "warning": false
+  }
 }
