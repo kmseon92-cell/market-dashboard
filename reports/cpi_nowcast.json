@@ -8,41 +8,15 @@
     },
     "forward_target": {
       "subcaption": "2026-12",
-      "cpi_yoy": 3.52525083009676,
-      "core_yoy": 2.90872324604619,
-      "nowcast_as_of": "12/09"
+      "cpi_yoy": 3.47107574104293,
+      "core_yoy": 2.9264595913618,
+      "nowcast_as_of": "12/10"
     },
-    "source_updated": "2026-12-09 00:00"
+    "source_updated": "2026-12-10 00:00"
   },
   "consensus": {
-    "cpi": {
-      "latest_release": null,
-      "next_release": {
-        "forecast": 3.7,
-        "previous": 3.7,
-        "actual": null,
-        "forecast_mom": -0.1,
-        "previous_mom": 0.4,
-        "actual_mom": null,
-        "occurrence_time": "2026-12-10T08:30:00-05:00",
-        "reference_period": "Nov",
-        "source": "forexfactory"
-      }
-    },
-    "core_cpi": {
-      "latest_release": null,
-      "next_release": {
-        "forecast": 2.9,
-        "previous": 2.6,
-        "actual": null,
-        "forecast_mom": 0.2,
-        "previous_mom": 0.3,
-        "actual_mom": null,
-        "occurrence_time": "2026-12-10T08:30:00-05:00",
-        "reference_period": "Nov",
-        "source": "forexfactory"
-      }
-    }
+    "cpi": null,
+    "core_cpi": null
   },
   "consensus_feed_ok": true,
   "history": [
@@ -215,7 +189,12 @@
       "month": "2026-10",
       "cpi_yoy": null,
       "core_yoy": null
+    },
+    {
+      "month": "2026-11",
+      "cpi_yoy": 3.68,
+      "core_yoy": 2.89
     }
   ],
-  "fetched_at": "2026-12-10T19:00:07"
+  "fetched_at": "2026-12-11T07:00:44"
 }
