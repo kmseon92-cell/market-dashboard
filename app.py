@@ -1779,8 +1779,11 @@ def render_cpi_yoy_chart() -> None:
     rows = []
     for h in hist:
         for key, name in (("cpi_yoy", "헤드라인"), ("core_yoy", "근원")):
-            rows.append({"월": pd.Timestamp(h["month"] + "-01"), "구분": name, "YoY": h.get(key)})
-    df = pd.DataFrame(rows)
+            rows.append({"월": pd.Timestamp(h["month"] + "-01"), "구분": name, "YoY": h.get(key),
+                         "비고": "추정(전년 기준월 보간)" if h.get("est") else "발표치"})
+    # null(25.10 셧다운 취소분)은 빼서 선을 이어 그린다 — null을 남기면 선이 끊겨
+    # 26.10(전년 기준월 없음)까지 비었을 때 최신 26.11이 외딴 점으로만 찍혔다(2026-12-14)
+    df = pd.DataFrame(rows).dropna(subset=["YoY"])
     color = alt.Color("구분:N", scale=alt.Scale(domain=["헤드라인", "근원"], range=["#c8434f", "#3d6fb6"]),
                       legend=alt.Legend(orient="top-left", title=None))
     base = alt.Chart(df).encode(
@@ -1788,15 +1791,24 @@ def render_cpi_yoy_chart() -> None:
         y=alt.Y("YoY:Q", title="YoY (%)", scale=alt.Scale(zero=False)),
         color=color,
     )
-    lines = base.mark_line(strokeWidth=2.4, point=alt.OverlayMarkDef(size=18)).encode(
-        tooltip=[alt.Tooltip("월:T", format="%Y.%-m"), "구분:N", alt.Tooltip("YoY:Q", format=".1f")])
-    last = df.dropna().sort_values("월").groupby("구분").tail(1)
+    tip = [alt.Tooltip("월:T", format="%Y.%-m"), "구분:N", alt.Tooltip("YoY:Q", format=".1f"), "비고:N"]
+    lines = base.mark_line(strokeWidth=2.4).encode(tooltip=tip)
+    pts = base.mark_point(size=30, filled=True, strokeWidth=1.8).encode(
+        tooltip=tip, shape=alt.value("circle"),
+        stroke=alt.Stroke("구분:N", scale=alt.Scale(domain=["헤드라인", "근원"], range=["#c8434f", "#3d6fb6"]),
+                          legend=None),
+        fill=alt.condition(alt.datum["비고"] == "발표치",
+                          alt.Fill("구분:N", scale=alt.Scale(domain=["헤드라인", "근원"], range=["#c8434f", "#3d6fb6"]),
+                                   legend=None), alt.value("white")),
+        opacity=alt.value(1))
+    last = df.sort_values("월").groupby("구분").tail(1)
     labels = alt.Chart(last).mark_text(align="left", dx=6, fontSize=13, fontWeight="bold").encode(
         x="월:T", y="YoY:Q", text=alt.Text("YoY:Q", format=".1f"), color=color)
     target = alt.Chart(pd.DataFrame({"y": [2.0]})).mark_rule(strokeDash=[4, 4], color="#6b7280").encode(y="y:Q")
-    st.altair_chart((target + lines + labels).properties(height=320), width="stretch")
+    st.altair_chart((target + lines + pts + labels).properties(height=320), width="stretch")
     lm = hist[-1]["month"]
-    st.caption(f"출처: FRED CPIAUCNS·CPILFENS(원계열, 발표치 YoY 기준) · 최신 {lm} · 점선=연준 목표 2% · 25.10월분 셧다운 통계 취소(공백)")
+    st.caption(f"출처: FRED CPIAUCNS·CPILFENS(원계열, 발표치 YoY 기준) · 최신 {lm} · 점선=연준 목표 2% · "
+               "25.10월분 셧다운 통계 취소(건너뜀) · 빈 점=26.10 추정(전년 기준월 없음 → 25.9·25.11 지수 보간)")
 
 
 def render_ism_chart() -> None:
