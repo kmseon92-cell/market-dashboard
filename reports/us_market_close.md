@@ -1,49 +1,43 @@
-<!-- updated: 2026-12-12 06:30 -->
+<!-- updated: 2026-12-15 06:30 -->
 🇺🇸 <b>미국 주식 데일리 스캔</b>
-📅 2026-12-12
+📅 2026-12-15
 ━━━━━━━━━━━━━━━
-다우 -0.29% | 나스닥 +1.06% | S&P500 +0.29% | 러셀2000 -0.27% | 필반도체 +4.22% | WTI $76.98 | 환율 1,325원
+다우 -1.01% | 나스닥 -1.17% | S&P500 -1.14% | 러셀2000 -0.98% | 필반도체 -2.99% | WTI $77.56 | 환율 1,325원
 
-📈 <b>52주 신고가 (6종목)</b>
+📈 <b>52주 신고가 (8종목)</b>
+
+<b>〈기술〉</b>
+  <b>ANT</b> Anthropic PBC
+    $123.08 (+1.2%) | $1.6T
+  <b>LSCC</b> Lattice Semiconductor Corp
+    $153.60 (+3.1%) | $21.9B
+
+<b>〈부동산〉</b>
+  <b>AHR</b> American Healthcare REIT Inc
+    $62.38 (+0.6%) | $14.6B
 
 <b>〈유틸리티〉</b>
   <b>AWK</b> American Water Works Co Inc
-    $157.89 (-0.1%) | $31.4B
+    $158.21 (+0.2%) | $31.5B
   <b>WTRG</b> Essential Utilities Inc
-    $47.58 (-0.2%) | $13.6B
+    $47.88 (+0.6%) | $13.7B
 
 <b>〈커뮤니케이션〉</b>
   <b>CHT</b> Chunghwa Telecom ADR
-    $51.52 (+0.1%) | $40.0B
-  <b>LLYVA</b> Liberty Live Holdings Inc
-    $113.03 (+1.6%) | $10.5B
-  <b>LYV</b> Live Nation Entertainment Inc
-    $195.93 (+1.3%) | $46.2B
+    $51.59 (+0.1%) | $40.0B
+
+<b>〈필수소비재〉</b>
+  <b>MICC</b> Magnum Ice Cream Company NV
+    $20.57 (+1.8%) | $12.6B
 
 <b>〈경기소비재〉</b>
   <b>YUM</b> Yum Brands Inc
-    $169.13 (+0.7%) | $45.4B
+    $170.50 (+0.8%) | $45.7B
 
-🚀 <b>8% 이상 급등 (7종목)</b>
+🚀 <b>8% 이상 급등 (1종목)</b>
 
-<b>〈기술〉</b>
-  <b>AVGO</b> Broadcom Inc
-    $350.57 (+8.7%) | $1.7T
-  <b>SHOP</b> Shopify Inc
-    $161.28 (+10.3%) | $207.5B
-  <b>LSCC</b> Lattice Semiconductor Corp
-    $149.03 (+9.0%) | $21.2B
-  <b>SITM</b> SiTime Corp
-    $147.53 (+8.6%) | $13.4B
-
-<b>〈산업재〉</b>
-  <b>LTM</b> LATAM Airlines Group SA ADR
-    $53.57 (+9.8%) | $15.3B
-  <b>UAL</b> United Airlines Holdings Inc
-    $113.19 (+10.8%) | $36.8B
-
-<b>〈경기소비재〉</b>
-  <b>RIVN</b> Rivian Automotive Inc
-    $11.98 (+8.8%) | $17.5B
+<b>〈커뮤니케이션〉</b>
+  <b>SKYD</b> Skydance Corp
+    $7.74 (+9.6%) | $39.0B
 
 
