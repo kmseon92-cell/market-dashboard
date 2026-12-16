@@ -1,24 +1,19 @@
 {
   "quotes": {
-    "NQ=F": {
-      "price": 26218.5,
-      "change": 202.25,
-      "pct": 0.78
-    },
-    "JPY=X": {
-      "price": 162.06,
-      "change": 0.26,
-      "pct": 0.16
+    "CL=F": {
+      "price": 76.93,
+      "change": 0.85,
+      "pct": 1.12
     },
     "^TNX": {
       "price": 4.843,
       "change": 0.004,
       "pct": 0.0827
     },
-    "^VIX": {
-      "price": 24.6,
-      "change": -0.8,
-      "pct": -3.15
+    "^TYX": {
+      "price": 5.246,
+      "change": 0.003,
+      "pct": 0.0469
     },
     "^TWII": {
       "price": 36866.52,
@@ -26,22 +21,18 @@
       "pct": 2.1175,
       "as_of": "2026-12-16",
       "time": "13:33:00",
-      "fetched_at": "2026-12-16T20:10:44+09:00"
+      "fetched_at": "2026-12-16T20:15:50+09:00"
     }
   },
   "errors": [
-    "CL=F: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "CL=F: investing: https://uk.investing.com/commodities/crude-oil: HTTPError: HTTP Error 403: Forbidden",
-    "^TYX: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "^TYX: investing: https://uk.investing.com/rates-bonds/u.s.-30-year-bond-yield: HTTPError: HTTP Error 403: Forbidden",
+    "NQ=F: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
+    "NQ=F: investing: https://uk.investing.com/indices/nq-100-futures: HTTPError: HTTP Error 403: Forbidden",
+    "JPY=X: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
+    "JPY=X: investing: https://uk.investing.com/currencies/usd-jpy: HTTPError: HTTP Error 403: Forbidden",
     "DX-Y.NYB: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "DX-Y.NYB: investing: https://uk.investing.com/indices/usdollar: HTTPError: HTTP Error 403: Forbidden"
+    "DX-Y.NYB: investing: https://uk.investing.com/indices/usdollar: HTTPError: HTTP Error 403: Forbidden",
+    "^VIX: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
+    "^VIX: investing: https://uk.investing.com/indices/volatility-s-p-500: HTTPError: HTTP Error 403: Forbidden"
   ],
-  "fetched_at": "2026-12-16T20:10:44+09:00",
-  "jpy_carry": {
-    "peak_3mo": 162.06,
-    "warn_level": 157.2,
-    "drop_pct": 0.0,
-    "warning": false
-  }
+  "fetched_at": "2026-12-16T20:15:50+09:00"
 }
