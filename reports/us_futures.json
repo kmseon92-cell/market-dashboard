@@ -1,29 +1,39 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 26261.0,
-      "change": 244.75,
-      "pct": 0.94
+      "price": 26259.25,
+      "change": 243.0,
+      "pct": 0.93
     },
     "CL=F": {
-      "price": 76.49,
-      "change": 0.41,
-      "pct": 0.54
+      "price": 76.61,
+      "change": 0.53,
+      "pct": 0.7
     },
     "JPY=X": {
-      "price": 162.04,
-      "change": 0.24,
-      "pct": 0.15
+      "price": 162.06,
+      "change": 0.26,
+      "pct": 0.16
     },
     "^TNX": {
       "price": 4.837,
       "change": -0.002,
       "pct": -0.0413
     },
+    "^TYX": {
+      "price": 5.24,
+      "change": -0.003,
+      "pct": -0.0313
+    },
     "DX-Y.NYB": {
-      "price": 106.241,
-      "change": 0.52,
-      "pct": 0.49
+      "price": 106.27,
+      "change": 0.549,
+      "pct": 0.52
+    },
+    "^VIX": {
+      "price": 24.69,
+      "change": -0.71,
+      "pct": -2.8
     },
     "^TWII": {
       "price": 36866.52,
@@ -31,19 +41,14 @@
       "pct": 2.1175,
       "as_of": "2026-12-16",
       "time": "13:33:00",
-      "fetched_at": "2026-12-16T19:30:07+09:00"
+      "fetched_at": "2026-12-16T19:35:11+09:00"
     }
   },
-  "errors": [
-    "^TYX: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "^TYX: investing: https://uk.investing.com/rates-bonds/u.s.-30-year-bond-yield: HTTPError: HTTP Error 403: Forbidden",
-    "^VIX: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "^VIX: investing: https://uk.investing.com/indices/volatility-s-p-500: HTTPError: HTTP Error 403: Forbidden"
-  ],
-  "fetched_at": "2026-12-16T19:30:07+09:00",
+  "errors": [],
+  "fetched_at": "2026-12-16T19:35:11+09:00",
   "jpy_carry": {
-    "peak_3mo": 162.04,
-    "warn_level": 157.18,
+    "peak_3mo": 162.06,
+    "warn_level": 157.2,
     "drop_pct": 0.0,
     "warning": false
   }
