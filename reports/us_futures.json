@@ -1,39 +1,34 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 26259.25,
-      "change": 243.0,
-      "pct": 0.93
+      "price": 26229.5,
+      "change": 213.25,
+      "pct": 0.82
     },
     "CL=F": {
-      "price": 76.61,
-      "change": 0.53,
-      "pct": 0.7
+      "price": 76.79,
+      "change": 0.71,
+      "pct": 0.93
     },
     "JPY=X": {
-      "price": 162.06,
-      "change": 0.26,
-      "pct": 0.16
+      "price": 162.09,
+      "change": 0.29,
+      "pct": 0.18
     },
     "^TNX": {
-      "price": 4.837,
-      "change": -0.002,
-      "pct": -0.0413
+      "price": 4.841,
+      "change": 0.002,
+      "pct": 0.0413
     },
     "^TYX": {
-      "price": 5.24,
-      "change": -0.003,
-      "pct": -0.0313
-    },
-    "DX-Y.NYB": {
-      "price": 106.27,
-      "change": 0.549,
-      "pct": 0.52
+      "price": 5.244,
+      "change": 0.001,
+      "pct": 0.0156
     },
     "^VIX": {
-      "price": 24.69,
-      "change": -0.71,
-      "pct": -2.8
+      "price": 24.59,
+      "change": -0.81,
+      "pct": -3.19
     },
     "^TWII": {
       "price": 36866.52,
@@ -41,14 +36,17 @@
       "pct": 2.1175,
       "as_of": "2026-12-16",
       "time": "13:33:00",
-      "fetched_at": "2026-12-16T19:35:11+09:00"
+      "fetched_at": "2026-12-16T19:40:15+09:00"
     }
   },
-  "errors": [],
-  "fetched_at": "2026-12-16T19:35:11+09:00",
+  "errors": [
+    "DX-Y.NYB: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
+    "DX-Y.NYB: investing: https://uk.investing.com/indices/usdollar: HTTPError: HTTP Error 403: Forbidden"
+  ],
+  "fetched_at": "2026-12-16T19:40:15+09:00",
   "jpy_carry": {
-    "peak_3mo": 162.06,
-    "warn_level": 157.2,
+    "peak_3mo": 162.09,
+    "warn_level": 157.23,
     "drop_pct": 0.0,
     "warning": false
   }
