@@ -1,34 +1,34 @@
 {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "window": [
-  "2026-12-10",
-  "2026-12-16"
+  "2026-12-11",
+  "2026-12-17"
  ],
- "base_date": "2026-12-09",
+ "base_date": "2026-12-10",
  "size": [
   {
    "name": "대형주",
-   "ret5": -4.33,
-   "tv_share": 88.7,
-   "tv_share_base": 89.6,
-   "tv5_jo": 68.1,
-   "tv_share_chg": -0.9
+   "ret5": -3.87,
+   "tv_share": 88.8,
+   "tv_share_base": 89.5,
+   "tv5_jo": 62.1,
+   "tv_share_chg": -0.7
   },
   {
    "name": "중형주",
-   "ret5": -3.42,
-   "tv_share": 8.7,
-   "tv_share_base": 7.8,
-   "tv5_jo": 6.7,
-   "tv_share_chg": 0.9
+   "ret5": -2.41,
+   "tv_share": 8.5,
+   "tv_share_base": 7.9,
+   "tv5_jo": 5.9,
+   "tv_share_chg": 0.6
   },
   {
    "name": "소형주",
-   "ret5": -1.48,
-   "tv_share": 2.6,
+   "ret5": -0.21,
+   "tv_share": 2.7,
    "tv_share_base": 2.6,
-   "tv5_jo": 2.0,
-   "tv_share_chg": 0.0
+   "tv5_jo": 1.9,
+   "tv_share_chg": 0.1
   }
  ],
  "size_verdict": "소형주",
@@ -40,15 +40,15 @@
    "name": "성장주",
    "etf": "KODEX 성장주",
    "code": "325010",
-   "ret5": -2.95,
-   "share": 75
+   "ret5": -2.82,
+   "share": 62
   },
   {
    "name": "가치주",
    "etf": "KODEX 가치주",
    "code": "275290",
-   "ret5": -5.44,
-   "share": 25
+   "ret5": -3.99,
+   "share": 38
   }
  ],
  "style_verdict": "성장주",
@@ -139,5 +139,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-16T16:10:04"
+ "fetched_at": "2026-12-17T16:10:05"
 }
