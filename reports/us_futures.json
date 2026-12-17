@@ -1,19 +1,19 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 26784.25,
-      "change": 264.0,
-      "pct": 1.0
+      "price": 26768.25,
+      "change": 248.0,
+      "pct": 0.94
     },
     "CL=F": {
-      "price": 79.82,
-      "change": 1.48,
-      "pct": 1.89
+      "price": 79.83,
+      "change": 1.49,
+      "pct": 1.9
     },
     "JPY=X": {
-      "price": 162.13,
-      "change": -0.09,
-      "pct": -0.0555
+      "price": 162.14,
+      "change": -0.08,
+      "pct": -0.0493
     },
     "^TNX": {
       "price": 4.927,
@@ -26,23 +26,29 @@
       "pct": 0.4961
     },
     "DX-Y.NYB": {
-      "price": 106.502,
-      "change": -0.116,
-      "pct": -0.11
+      "price": 106.489,
+      "change": -0.129,
+      "pct": -0.12
     },
     "^VIX": {
       "price": 23.77,
       "change": -1.63,
       "pct": -6.42
+    },
+    "^TWII": {
+      "price": 38127.24,
+      "change": 1260.72,
+      "pct": 3.4197,
+      "as_of": "2026-12-17",
+      "time": "11:28:00",
+      "fetched_at": "2026-12-17T12:29:36+09:00"
     }
   },
-  "errors": [
-    "^TWII: twse: URLError: <urlopen error [Errno 54] Connection reset by peer>"
-  ],
-  "fetched_at": "2026-12-17T12:24:32+09:00",
+  "errors": [],
+  "fetched_at": "2026-12-17T12:29:36+09:00",
   "jpy_carry": {
-    "peak_3mo": 162.13,
-    "warn_level": 157.27,
+    "peak_3mo": 162.14,
+    "warn_level": 157.28,
     "drop_pct": 0.0,
     "warning": false
   }
