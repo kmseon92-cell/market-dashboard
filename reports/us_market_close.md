@@ -1,85 +1,133 @@
-<!-- updated: 2026-12-17 06:30 -->
+<!-- updated: 2026-12-18 06:30 -->
 🇺🇸 <b>미국 주식 데일리 스캔</b>
-📅 2026-12-17
+📅 2026-12-18
 ━━━━━━━━━━━━━━━
-다우 +0.41% | 나스닥 +1.47% | S&P500 +1.17% | 러셀2000 +0.84% | 필반도체 +6.00% | WTI $78.82 | 환율 1,355원
+다우 +2.24% | 나스닥 +4.23% | S&P500 +3.25% | 러셀2000 +2.34% | 필반도체 +8.78% | WTI $80.61 | 환율 1,340원
 
-📈 <b>52주 신고가 (4종목)</b>
+📈 <b>52주 신고가 (11종목)</b>
 
 <b>〈기술〉</b>
+  <b>ANET</b> Arista Networks Inc
+    $219.67 (+7.6%) | $277.5B
   <b>ANT</b> Anthropic PBC
-    $131.49 (+1.8%) | $1.8T
-  <b>LSCC</b> Lattice Semiconductor Corp 🔥
-    $170.50 (+8.5%) | $24.2B
+    $137.16 (+4.4%) | $1.8T
+  <b>LSCC</b> Lattice Semiconductor Corp
+    $181.36 (+6.4%) | $25.8B
+
+<b>〈부동산〉</b>
+  <b>AHR</b> American Healthcare REIT Inc
+    $63.39 (+2.4%) | $14.8B
+  <b>JAN</b> Janus Living Inc
+    $36.09 (+2.9%) | $12.2B
 
 <b>〈헬스케어〉</b>
-  <b>ALKS</b> Alkermes plc 🔥
-    $67.86 (+27.1%) | $11.4B
+  <b>ALKS</b> Alkermes plc
+    $69.08 (+1.7%) | $11.6B
+  <b>HNGE</b> Hinge Health Inc
+    $127.90 (+5.1%) | $10.4B
+  <b>MRNA</b> Moderna Inc 🔥
+    $242.05 (+9.6%) | $97.9B
+  <b>SYRE</b> Spyre Therapeutics Inc
+    $110.52 (+4.3%) | $10.5B
+
+<b>〈금융〉</b>
+  <b>FRHC</b> Freedom Holding Corp
+    $192.80 (+7.1%) | $12.3B
 
 <b>〈커뮤니케이션〉</b>
-  <b>CHT</b> Chunghwa Telecom ADR
-    $52.38 (+0.6%) | $40.6B
+  <b>GSAT</b> Globalstar Inc
+    $87.49 (+0.9%) | $11.3B
 
-🚀 <b>8% 이상 급등 (27종목)</b>
+🚀 <b>8% 이상 급등 (38종목)</b>
 
 <b>〈기술〉</b>
   <b>AMD</b> Advanced Micro Devices Inc
-    $453.98 (+9.2%) | $744.6B
-  <b>DELL</b> Dell Technologies Inc
-    $322.70 (+8.2%) | $201.2B
-  <b>SKHY</b> SK Hynix Inc ADR
-    $128.29 (+9.2%) | $881.9B
-  <b>ALAB</b> Astera Labs Inc
-    $207.23 (+10.3%) | $36.2B
+    $507.32 (+11.6%) | $832.0B
   <b>ARM</b> Arm Holdings Plc ADR
-    $170.79 (+9.2%) | $182.8B
+    $192.64 (+12.8%) | $206.1B
+  <b>DELL</b> Dell Technologies Inc
+    $349.76 (+8.4%) | $218.1B
+  <b>INTC</b> Intel Corp
+    $58.60 (+9.2%) | $311.4B
+  <b>NVDA</b> NVIDIA Corp
+    $137.95 (+11.9%) | $3.3T
+  <b>ALAB</b> Astera Labs Inc
+    $237.98 (+14.7%) | $41.6B
+  <b>ASTS</b> AST SpaceMobile Inc
+    $25.96 (+12.8%) | $10.1B
   <b>ASX</b> ASE Technology Holding CoLtd ADR
-    $31.12 (+8.0%) | $68.7B
+    $33.84 (+8.7%) | $74.7B
   <b>CBRS</b> Cerebras Systems Inc
-    $127.48 (+17.0%) | $29.2B
-  <b>CIEN</b> CIENA Corp
-    $279.42 (+13.7%) | $39.6B
-  <b>CLS</b> Celestica Inc
-    $230.11 (+13.1%) | $29.0B
+    $141.50 (+10.9%) | $32.4B
+  <b>COHR</b> Coherent Corp
+    $287.37 (+11.0%) | $56.6B
   <b>CRDO</b> Credo Technology Group Holding Ltd
-    $92.53 (+9.8%) | $17.5B
+    $107.14 (+15.7%) | $20.3B
   <b>CRWV</b> CoreWeave Inc
-    $47.11 (+14.2%) | $26.5B
-  <b>ENTG</b> Entegris Inc
-    $151.03 (+12.0%) | $23.1B
-  <b>FLEX</b> Flex Ltd
-    $81.51 (+9.2%) | $30.1B
+    $51.61 (+9.4%) | $29.1B
+  <b>DDOG</b> Datadog Inc
+    $201.29 (+8.1%) | $72.7B
   <b>FN</b> Fabrinet
-    $361.38 (+10.7%) | $12.9B
-  <b>JBL</b> Jabil Inc
-    $287.42 (+21.0%) | $29.5B
+    $393.01 (+8.8%) | $14.0B
+  <b>IONQ</b> IonQ Inc
+    $33.05 (+10.3%) | $15.3B
+  <b>LITE</b> Lumentum Holdings Inc
+    $699.67 (+11.0%) | $63.5B
+  <b>MPWR</b> Monolithic Power System Inc
+    $1,540.80 (+11.4%) | $75.1B
+  <b>MRVL</b> Marvell Technology Inc
+    $176.68 (+11.0%) | $155.2B
+  <b>MSTR</b> Strategy Inc
+    $58.80 (+9.6%) | $24.8B
+  <b>MTSI</b> MACOM Technology Solutions Holdings Inc
+    $271.10 (+9.4%) | $20.8B
   <b>NBIS</b> Nebius Group NV
-    $93.28 (+9.0%) | $27.3B
-  <b>P</b> Everpure Inc
-    $121.16 (+11.9%) | $40.5B
+    $102.29 (+9.5%) | $30.0B
+  <b>ON</b> ON Semiconductor Corp
+    $70.79 (+9.5%) | $27.6B
+  <b>RMBS</b> Rambus Inc
+    $95.55 (+8.7%) | $10.2B
   <b>SITM</b> SiTime Corp
-    $155.24 (+11.5%) | $14.1B
+    $176.80 (+13.9%) | $16.0B
   <b>SMCI</b> Super Micro Computer Inc
-    $23.02 (+9.2%) | $15.2B
-  <b>SNDK</b> Sandisk Corp
-    $91.96 (+11.8%) | $104.7B
-  <b>STM</b> ST Microelectronics
-    $43.84 (+9.7%) | $39.3B
+    $25.44 (+10.4%) | $16.8B
   <b>STX</b> Seagate Technology Holdings Plc
-    $567.90 (+11.2%) | $130.4B
-  <b>TER</b> Teradyne Inc
-    $237.48 (+9.0%) | $37.1B
+    $631.39 (+11.2%) | $144.9B
   <b>TSEM</b> Tower Semiconductor Ltd
-    $137.10 (+11.3%) | $15.6B
+    $150.73 (+9.9%) | $17.1B
   <b>WDC</b> Western Digital Corp
-    $347.82 (+11.1%) | $130.2B
+    $380.09 (+9.3%) | $142.3B
 
 <b>〈산업재〉</b>
-  <b>GEV</b> GE Vernova Inc
-    $767.07 (+8.6%) | $203.0B
+  <b>BE</b> Bloom Energy Corp
+    $212.21 (+10.5%) | $62.7B
+  <b>INIO</b> Innio NV
+    $15.64 (+12.6%) | $11.7B
+  <b>MTZ</b> Mastec Inc
+    $186.99 (+9.1%) | $15.0B
+
+<b>〈금융〉</b>
+  <b>CRCL</b> Circle Internet Group Inc
+    $44.86 (+10.2%) | $11.5B
+  <b>HOOD</b> Robinhood Markets Inc
+    $72.49 (+12.2%) | $65.3B
+  <b>PS</b> Pershing Square Inc
+    $34.46 (+11.1%) | $13.8B
+
+<b>〈경기소비재〉</b>
+  <b>DKNG</b> DraftKings Inc
+    $16.98 (+8.2%) | $15.1B
+
+<b>〈유틸리티〉</b>
+  <b>ENLT</b> Enlight Renewable Energy Ltd
+    $84.49 (+10.0%) | $11.8B
+
+<b>〈커뮤니케이션〉</b>
+  <b>SKYD</b> Skydance Corp
+    $8.45 (+10.6%) | $42.6B
 
 <b>〈헬스케어〉</b>
-  <b>NTRA</b> Natera Inc
-    $326.09 (+9.6%) | $47.3B
+  <b>TEM</b> Tempus AI Inc
+    $65.79 (+12.7%) | $12.9B
 
 
