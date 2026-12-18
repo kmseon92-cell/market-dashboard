@@ -1,49 +1,55 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 27402.25,
-      "change": -265.75,
-      "pct": -0.96
+      "price": 27388.25,
+      "change": -279.75,
+      "pct": -1.01
     },
     "CL=F": {
-      "price": 81.3,
-      "change": -0.21,
-      "pct": -0.26
+      "price": 81.28,
+      "change": -0.23,
+      "pct": -0.28
     },
     "JPY=X": {
-      "price": 161.06,
-      "change": -0.45,
-      "pct": -0.2786
+      "price": 161.01,
+      "change": -0.5,
+      "pct": -0.3096
     },
     "^TNX": {
-      "price": 4.979,
-      "change": 0.008,
-      "pct": 0.1609
+      "price": 4.983,
+      "change": 0.012,
+      "pct": 0.2414
     },
     "^TYX": {
-      "price": 5.37,
-      "change": 0.006,
-      "pct": 0.0938
+      "price": 5.374,
+      "change": 0.01,
+      "pct": 0.1406
     },
     "DX-Y.NYB": {
-      "price": 105.948,
-      "change": -0.097,
-      "pct": -0.09
+      "price": 105.929,
+      "change": -0.116,
+      "pct": -0.11
     },
     "^VIX": {
       "price": 20.38,
       "change": -3.39,
       "pct": -14.26
+    },
+    "^TWII": {
+      "price": 38612.83,
+      "change": 345.6,
+      "pct": 0.9031,
+      "as_of": "2026-12-18",
+      "time": "10:48:00",
+      "fetched_at": "2026-12-18T11:48:55+09:00"
     }
   },
-  "errors": [
-    "^TWII: twse: URLError: <urlopen error [Errno 54] Connection reset by peer>"
-  ],
-  "fetched_at": "2026-12-18T11:43:51+09:00",
+  "errors": [],
+  "fetched_at": "2026-12-18T11:48:55+09:00",
   "jpy_carry": {
     "peak_3mo": 161.79,
     "warn_level": 156.94,
-    "drop_pct": -0.45,
+    "drop_pct": -0.48,
     "warning": false
   }
 }
