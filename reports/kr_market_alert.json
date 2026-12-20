@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T08:00:59",
+  "fetched_at": "2026-12-21T08:01:02",
   "alerts": [
     {
       "stock_name": "유수홀딩스",
@@ -11,15 +11,15 @@
       "judgment_date": "2027-01-04",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 10112.0,
+      "threshold_price": 10080.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 10112.0,
-        "cond2_15d_100pct": 13180.0,
+        "cond1_5d_60pct": 10080.0,
+        "cond2_15d_100pct": 13400.0,
         "cond3_15d_high": 12840.0,
         "binding": "5일60%"
       },
-      "current_price": 12830.0,
-      "current_date": "2026-12-17",
+      "current_price": 12840.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "000700.KS",
       "price_error": null
@@ -36,38 +36,15 @@
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": 8330.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 10192.0,
-        "cond2_15d_100pct": 12000.0,
+        "cond1_5d_60pct": 8448.0,
+        "cond2_15d_100pct": 11320.0,
         "cond3_15d_high": 8330.0,
         "binding": "15일신고가"
       },
-      "current_price": 7000.0,
-      "current_date": "2026-12-17",
+      "current_price": 7110.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "004545.KS",
-      "price_error": null
-    },
-    {
-      "stock_name": "티앤이코리아",
-      "stock_code": "0053F0",
-      "market": "코스닥",
-      "alert_type": "투자경고",
-      "disclose_date": "2026-12-03",
-      "designated_date": "2026-12-04",
-      "judgment_date": "2026-12-18",
-      "judgment_source": "공시",
-      "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 22600.0,
-      "threshold_breakdown": {
-        "cond1_5d_60pct": 34160.0,
-        "cond2_15d_100pct": 23200.0,
-        "cond3_15d_high": 22600.0,
-        "binding": "15일신고가"
-      },
-      "current_price": 25000.0,
-      "current_date": "2026-12-17",
-      "is_at_risk": true,
-      "ticker": "0053F0.KQ",
       "price_error": null
     },
     {
@@ -82,11 +59,34 @@
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": null,
       "threshold_breakdown": null,
-      "current_price": 544.0,
-      "current_date": "2026-10-22",
+      "current_price": null,
+      "current_date": null,
       "is_at_risk": null,
-      "ticker": "012340.KQ",
-      "price_error": "insufficient history (<15 days)"
+      "ticker": null,
+      "price_error": "all halted"
+    },
+    {
+      "stock_name": "래블업",
+      "stock_code": "0147B0",
+      "market": "코스닥",
+      "alert_type": "투자경고",
+      "disclose_date": "2026-12-18",
+      "designated_date": "2026-12-21",
+      "judgment_date": "2027-01-06",
+      "judgment_source": "시행세칙",
+      "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
+      "threshold_price": 17870.0,
+      "threshold_breakdown": {
+        "cond1_5d_60pct": 17920.0,
+        "cond2_15d_100pct": 24680.0,
+        "cond3_15d_high": 17870.0,
+        "binding": "15일신고가"
+      },
+      "current_price": 17920.0,
+      "current_date": "2026-12-18",
+      "is_at_risk": true,
+      "ticker": "0147B0.KQ",
+      "price_error": null
     },
     {
       "stock_name": "에이엔피",
@@ -116,16 +116,16 @@
       "judgment_date": "2027-01-04",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 3000.0,
+      "threshold_price": 3138.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 4344.0,
-        "cond2_15d_100pct": 3000.0,
+        "cond1_5d_60pct": 4168.0,
+        "cond2_15d_100pct": 3138.0,
         "cond3_15d_high": 3170.0,
         "binding": "15일100%"
       },
-      "current_price": 3115.0,
-      "current_date": "2026-12-17",
-      "is_at_risk": true,
+      "current_price": 3095.0,
+      "current_date": "2026-12-18",
+      "is_at_risk": false,
       "ticker": "027040.KQ",
       "price_error": null
     },
@@ -139,16 +139,16 @@
       "judgment_date": "2027-01-05",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 6150.0,
+      "threshold_price": 6180.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 8224.0,
-        "cond2_15d_100pct": 6180.0,
-        "cond3_15d_high": 6150.0,
+        "cond1_5d_60pct": 7576.0,
+        "cond2_15d_100pct": 6410.0,
+        "cond3_15d_high": 6180.0,
         "binding": "15일신고가"
       },
-      "current_price": 6180.0,
-      "current_date": "2026-12-17",
-      "is_at_risk": true,
+      "current_price": 5460.0,
+      "current_date": "2026-12-18",
+      "is_at_risk": false,
       "ticker": "041460.KQ",
       "price_error": null
     },
@@ -164,13 +164,13 @@
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": 25500.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 36000.0,
-        "cond2_15d_100pct": 25580.0,
+        "cond1_5d_60pct": 36480.0,
+        "cond2_15d_100pct": 28700.0,
         "cond3_15d_high": 25500.0,
         "binding": "15일신고가"
       },
-      "current_price": 21550.0,
-      "current_date": "2026-12-17",
+      "current_price": 22400.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "042000.KQ",
       "price_error": null
@@ -185,15 +185,15 @@
       "judgment_date": "2026-12-23",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 10980.0,
+      "threshold_price": 11000.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 16208.0,
-        "cond2_15d_100pct": 10980.0,
+        "cond1_5d_60pct": 15136.0,
+        "cond2_15d_100pct": 11400.0,
         "cond3_15d_high": 11000.0,
-        "binding": "15일100%"
+        "binding": "15일신고가"
       },
-      "current_price": 9230.0,
-      "current_date": "2026-12-17",
+      "current_price": 9810.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "053300.KQ",
       "price_error": null
@@ -208,15 +208,15 @@
       "judgment_date": "2026-12-17",
       "judgment_source": "공시",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 2244.0,
+      "threshold_price": 2288.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 3968.0,
-        "cond2_15d_100pct": 2244.0,
+        "cond1_5d_60pct": 3416.0,
+        "cond2_15d_100pct": 2288.0,
         "cond3_15d_high": 3420.0,
         "binding": "15일100%"
       },
-      "current_price": 2400.0,
-      "current_date": "2026-12-17",
+      "current_price": 2420.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "060900.KQ",
       "price_error": null
@@ -233,13 +233,13 @@
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": 13250.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 21184.0,
-        "cond2_15d_100pct": 13820.0,
+        "cond1_5d_60pct": 20960.0,
+        "cond2_15d_100pct": 14100.0,
         "cond3_15d_high": 13250.0,
         "binding": "15일신고가"
       },
-      "current_price": 11220.0,
-      "current_date": "2026-12-17",
+      "current_price": 10650.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "067920.KQ",
       "price_error": null
@@ -272,15 +272,15 @@
       "judgment_date": "2026-12-18",
       "judgment_source": "공시",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 4656.0,
+      "threshold_price": 4808.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 4656.0,
-        "cond2_15d_100pct": 5800.0,
-        "cond3_15d_high": 5220.0,
+        "cond1_5d_60pct": 4808.0,
+        "cond2_15d_100pct": 5780.0,
+        "cond3_15d_high": 5910.0,
         "binding": "5일60%"
       },
-      "current_price": 5910.0,
-      "current_date": "2026-12-17",
+      "current_price": 5990.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "078860.KQ",
       "price_error": null
@@ -295,16 +295,16 @@
       "judgment_date": "2027-01-05",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 64000.0,
+      "threshold_price": 71200.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 92640.0,
-        "cond2_15d_100pct": 99400.0,
-        "cond3_15d_high": 64000.0,
+        "cond1_5d_60pct": 85280.0,
+        "cond2_15d_100pct": 104800.0,
+        "cond3_15d_high": 71200.0,
         "binding": "15일신고가"
       },
-      "current_price": 71200.0,
-      "current_date": "2026-12-17",
-      "is_at_risk": true,
+      "current_price": 64900.0,
+      "current_date": "2026-12-18",
+      "is_at_risk": false,
       "ticker": "092870.KQ",
       "price_error": null
     },
@@ -318,15 +318,15 @@
       "judgment_date": "2026-12-22",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 15340.0,
+      "threshold_price": 16460.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 21376.0,
-        "cond2_15d_100pct": 15340.0,
+        "cond1_5d_60pct": 20960.0,
+        "cond2_15d_100pct": 16560.0,
         "cond3_15d_high": 16460.0,
-        "binding": "15일100%"
+        "binding": "15일신고가"
       },
-      "current_price": 12870.0,
-      "current_date": "2026-12-17",
+      "current_price": 12880.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "115500.KQ",
       "price_error": null
@@ -341,15 +341,15 @@
       "judgment_date": "2026-12-16",
       "judgment_source": "공시",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 12240.0,
+      "threshold_price": 12810.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 19328.0,
-        "cond2_15d_100pct": 12240.0,
-        "cond3_15d_high": 12370.0,
-        "binding": "15일100%"
+        "cond1_5d_60pct": 17280.0,
+        "cond2_15d_100pct": 15900.0,
+        "cond3_15d_high": 12810.0,
+        "binding": "15일신고가"
       },
-      "current_price": 12810.0,
-      "current_date": "2026-12-17",
+      "current_price": 13000.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "129920.KQ",
       "price_error": null
@@ -364,16 +364,16 @@
       "judgment_date": "2026-12-31",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 185000.0,
+      "threshold_price": 189300.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 285120.0,
-        "cond2_15d_100pct": 302200.0,
-        "cond3_15d_high": 185000.0,
+        "cond1_5d_60pct": 282400.0,
+        "cond2_15d_100pct": 326400.0,
+        "cond3_15d_high": 189300.0,
         "binding": "15일신고가"
       },
-      "current_price": 189300.0,
-      "current_date": "2026-12-17",
-      "is_at_risk": true,
+      "current_price": 182300.0,
+      "current_date": "2026-12-18",
+      "is_at_risk": false,
       "ticker": "131290.KQ",
       "price_error": null
     },
@@ -389,13 +389,13 @@
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": 12580.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 16544.0,
-        "cond2_15d_100pct": 15200.0,
+        "cond1_5d_60pct": 15904.0,
+        "cond2_15d_100pct": 15520.0,
         "cond3_15d_high": 12580.0,
         "binding": "15일신고가"
       },
-      "current_price": 10640.0,
-      "current_date": "2026-12-17",
+      "current_price": 11000.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "150900.KQ",
       "price_error": null
@@ -410,15 +410,15 @@
       "judgment_date": "2026-12-28",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 8550.0,
+      "threshold_price": 9680.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 15488.0,
-        "cond2_15d_100pct": 8550.0,
+        "cond1_5d_60pct": 14416.0,
+        "cond2_15d_100pct": 10420.0,
         "cond3_15d_high": 9680.0,
-        "binding": "15일100%"
+        "binding": "15일신고가"
       },
-      "current_price": 7730.0,
-      "current_date": "2026-12-17",
+      "current_price": 8020.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "158430.KQ",
       "price_error": null
@@ -433,16 +433,16 @@
       "judgment_date": "2026-12-18",
       "judgment_source": "공시",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 22340.0,
+      "threshold_price": 23200.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 31152.0,
-        "cond2_15d_100pct": 22340.0,
+        "cond1_5d_60pct": 32480.0,
+        "cond2_15d_100pct": 23200.0,
         "cond3_15d_high": 24600.0,
         "binding": "15일100%"
       },
-      "current_price": 22750.0,
-      "current_date": "2026-12-17",
-      "is_at_risk": true,
+      "current_price": 21800.0,
+      "current_date": "2026-12-18",
+      "is_at_risk": false,
       "ticker": "170790.KQ",
       "price_error": null
     },
@@ -453,8 +453,8 @@
       "alert_type": "투자경고",
       "disclose_date": "2026-12-16",
       "designated_date": "2026-12-17",
-      "judgment_date": "2027-01-04",
-      "judgment_source": "시행세칙",
+      "judgment_date": "2026-12-21",
+      "judgment_source": "공시",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": null,
       "threshold_breakdown": null,
@@ -465,26 +465,26 @@
       "price_error": "no data"
     },
     {
-      "stock_name": "드림시큐리티",
-      "stock_code": "203650",
+      "stock_name": "웹스",
+      "stock_code": "196700",
       "market": "코스닥",
       "alert_type": "투자경고",
-      "disclose_date": "2026-12-04",
-      "designated_date": "2026-12-07",
-      "judgment_date": "2026-12-11",
-      "judgment_source": "공시",
+      "disclose_date": "2026-12-18",
+      "designated_date": "2026-12-21",
+      "judgment_date": "2027-01-06",
+      "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 3795.0,
+      "threshold_price": 1590.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 5904.0,
-        "cond2_15d_100pct": 4140.0,
-        "cond3_15d_high": 3795.0,
-        "binding": "15일신고가"
+        "cond1_5d_60pct": 1699.2,
+        "cond2_15d_100pct": 1590.0,
+        "cond3_15d_high": 1622.0,
+        "binding": "15일100%"
       },
-      "current_price": 3290.0,
-      "current_date": "2026-12-17",
-      "is_at_risk": false,
-      "ticker": "203650.KQ",
+      "current_price": 1771.0,
+      "current_date": "2026-12-18",
+      "is_at_risk": true,
+      "ticker": "196700.KQ",
       "price_error": null
     },
     {
@@ -499,13 +499,13 @@
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": 3780.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 5168.0,
-        "cond2_15d_100pct": 4000.0,
+        "cond1_5d_60pct": 4792.0,
+        "cond2_15d_100pct": 4240.0,
         "cond3_15d_high": 3780.0,
         "binding": "15일신고가"
       },
-      "current_price": 2960.0,
-      "current_date": "2026-12-17",
+      "current_price": 3000.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "232830.KQ",
       "price_error": null
@@ -522,13 +522,13 @@
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": 74200.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 115360.0,
-        "cond2_15d_100pct": 80700.0,
+        "cond1_5d_60pct": 108960.0,
+        "cond2_15d_100pct": 81900.0,
         "cond3_15d_high": 74200.0,
         "binding": "15일신고가"
       },
-      "current_price": 64700.0,
-      "current_date": "2026-12-17",
+      "current_price": 64900.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "263860.KQ",
       "price_error": null
@@ -543,15 +543,15 @@
       "judgment_date": "2027-01-05",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 7000.0,
+      "threshold_price": 8300.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 9440.0,
-        "cond2_15d_100pct": 7700.0,
-        "cond3_15d_high": 7000.0,
-        "binding": "15일신고가"
+        "cond1_5d_60pct": 9472.0,
+        "cond2_15d_100pct": 8300.0,
+        "cond3_15d_high": 8770.0,
+        "binding": "15일100%"
       },
-      "current_price": 8770.0,
-      "current_date": "2026-12-17",
+      "current_price": 9090.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "273060.KQ",
       "price_error": null
@@ -568,13 +568,13 @@
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": 2235.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 3190.4,
-        "cond2_15d_100pct": 2274.0,
+        "cond1_5d_60pct": 3576.0,
+        "cond2_15d_100pct": 2414.0,
         "cond3_15d_high": 2235.0,
         "binding": "15일신고가"
       },
-      "current_price": 1768.0,
-      "current_date": "2026-12-17",
+      "current_price": 1713.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "289220.KQ",
       "price_error": null
@@ -589,16 +589,16 @@
       "judgment_date": "2026-12-18",
       "judgment_source": "공시",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 4620.0,
+      "threshold_price": 4720.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 6128.0,
-        "cond2_15d_100pct": 4620.0,
+        "cond1_5d_60pct": 6720.0,
+        "cond2_15d_100pct": 4720.0,
         "cond3_15d_high": 5460.0,
         "binding": "15일100%"
       },
-      "current_price": 4635.0,
-      "current_date": "2026-12-17",
-      "is_at_risk": true,
+      "current_price": 4565.0,
+      "current_date": "2026-12-18",
+      "is_at_risk": false,
       "ticker": "290270.KQ",
       "price_error": null
     },
@@ -614,11 +614,11 @@
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": null,
       "threshold_breakdown": null,
-      "current_price": 301.0,
-      "current_date": "2026-10-22",
+      "current_price": null,
+      "current_date": null,
       "is_at_risk": null,
-      "ticker": "308100.KQ",
-      "price_error": "insufficient history (<15 days)"
+      "ticker": null,
+      "price_error": "all halted"
     },
     {
       "stock_name": "라닉스",
@@ -632,13 +632,13 @@
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
       "threshold_price": 1969.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 2502.4,
-        "cond2_15d_100pct": 2010.0,
+        "cond1_5d_60pct": 2268.8,
+        "cond2_15d_100pct": 2154.0,
         "cond3_15d_high": 1969.0,
         "binding": "15일신고가"
       },
-      "current_price": 1560.0,
-      "current_date": "2026-12-17",
+      "current_price": 1640.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "317120.KQ",
       "price_error": null
@@ -653,15 +653,15 @@
       "judgment_date": "2026-12-18",
       "judgment_source": "공시",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 9090.0,
+      "threshold_price": 9700.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 13072.0,
-        "cond2_15d_100pct": 9090.0,
-        "cond3_15d_high": 9570.0,
-        "binding": "15일100%"
+        "cond1_5d_60pct": 12864.0,
+        "cond2_15d_100pct": 10000.0,
+        "cond3_15d_high": 9700.0,
+        "binding": "15일신고가"
       },
-      "current_price": 9700.0,
-      "current_date": "2026-12-17",
+      "current_price": 10210.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "331740.KQ",
       "price_error": null
@@ -676,15 +676,15 @@
       "judgment_date": "2026-12-18",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 26300.0,
+      "threshold_price": 26850.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 38800.0,
-        "cond2_15d_100pct": 45400.0,
-        "cond3_15d_high": 26300.0,
+        "cond1_5d_60pct": 39600.0,
+        "cond2_15d_100pct": 48500.0,
+        "cond3_15d_high": 26850.0,
         "binding": "15일신고가"
       },
-      "current_price": 26850.0,
-      "current_date": "2026-12-17",
+      "current_price": 27000.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "347700.KQ",
       "price_error": null
@@ -699,15 +699,15 @@
       "judgment_date": "2026-12-21",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 27060.0,
+      "threshold_price": 28540.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 48080.0,
-        "cond2_15d_100pct": 27060.0,
+        "cond1_5d_60pct": 46240.0,
+        "cond2_15d_100pct": 28540.0,
         "cond3_15d_high": 34000.0,
         "binding": "15일100%"
       },
-      "current_price": 28950.0,
-      "current_date": "2026-12-17",
+      "current_price": 29700.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "356680.KQ",
       "price_error": null
@@ -722,15 +722,15 @@
       "judgment_date": "2026-12-16",
       "judgment_source": "공시",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 170.0,
+      "threshold_price": 194.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 323.20000000000005,
-        "cond2_15d_100pct": 170.0,
-        "cond3_15d_high": 236.0,
+        "cond1_5d_60pct": 348.8,
+        "cond2_15d_100pct": 194.0,
+        "cond3_15d_high": 249.0,
         "binding": "15일100%"
       },
-      "current_price": 249.0,
-      "current_date": "2026-12-16",
+      "current_price": 250.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "390110.KS",
       "price_error": null
@@ -745,15 +745,15 @@
       "judgment_date": "2027-01-04",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 93760.0,
+      "threshold_price": 102800.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 93760.0,
-        "cond2_15d_100pct": 109000.0,
+        "cond1_5d_60pct": 135040.0,
+        "cond2_15d_100pct": 107600.0,
         "cond3_15d_high": 102800.0,
-        "binding": "5일60%"
+        "binding": "15일신고가"
       },
-      "current_price": 92700.0,
-      "current_date": "2026-12-17",
+      "current_price": 88900.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "448900.KQ",
       "price_error": null
@@ -768,15 +768,15 @@
       "judgment_date": "2026-12-08",
       "judgment_source": "공시",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 33340.0,
+      "threshold_price": 35700.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 55280.0,
-        "cond2_15d_100pct": 33340.0,
+        "cond1_5d_60pct": 48480.0,
+        "cond2_15d_100pct": 35700.0,
         "cond3_15d_high": 39500.0,
         "binding": "15일100%"
       },
-      "current_price": 35350.0,
-      "current_date": "2026-12-17",
+      "current_price": 36250.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "456010.KQ",
       "price_error": null
@@ -791,15 +791,15 @@
       "judgment_date": "2026-12-24",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 6080.0,
+      "threshold_price": 6150.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 11088.0,
-        "cond2_15d_100pct": 6080.0,
+        "cond1_5d_60pct": 9792.0,
+        "cond2_15d_100pct": 6150.0,
         "cond3_15d_high": 6960.0,
         "binding": "15일100%"
       },
-      "current_price": 5410.0,
-      "current_date": "2026-12-17",
+      "current_price": 5240.0,
+      "current_date": "2026-12-18",
       "is_at_risk": false,
       "ticker": "465480.KQ",
       "price_error": null
@@ -811,18 +811,18 @@
       "alert_type": "투자경고",
       "disclose_date": "2026-12-09",
       "designated_date": "2026-12-10",
-      "judgment_date": "2026-12-16",
+      "judgment_date": "2026-12-21",
       "judgment_source": "공시",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 18320.0,
+      "threshold_price": 22720.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 31472.0,
-        "cond2_15d_100pct": 18320.0,
+        "cond1_5d_60pct": 30160.0,
+        "cond2_15d_100pct": 22720.0,
         "cond3_15d_high": 23600.0,
         "binding": "15일100%"
       },
-      "current_price": 22050.0,
-      "current_date": "2026-12-17",
+      "current_price": 25000.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "471800.KQ",
       "price_error": null
@@ -837,15 +837,15 @@
       "judgment_date": "2027-01-05",
       "judgment_source": "시행세칙",
       "release_condition": "해제: T종가 < min(T-5×1.60, T-15×2.00, 최근15일 신고가) (시행세칙 OR 조건 모두 미충족)",
-      "threshold_price": 2502.0,
+      "threshold_price": 2918.0,
       "threshold_breakdown": {
-        "cond1_5d_60pct": 4368.0,
-        "cond2_15d_100pct": 2502.0,
-        "cond3_15d_high": 3270.0,
+        "cond1_5d_60pct": 4280.0,
+        "cond2_15d_100pct": 2918.0,
+        "cond3_15d_high": 3380.0,
         "binding": "15일100%"
       },
-      "current_price": 3380.0,
-      "current_date": "2026-12-16",
+      "current_price": 3300.0,
+      "current_date": "2026-12-18",
       "is_at_risk": true,
       "ticker": "208640.KQ",
       "price_error": null
