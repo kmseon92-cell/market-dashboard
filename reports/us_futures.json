@@ -1,9 +1,9 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 28169.5,
-      "change": 51.25,
-      "pct": 0.18
+      "price": 28158.75,
+      "change": 40.5,
+      "pct": 0.14
     },
     "CL=F": {
       "price": 81.6,
@@ -26,20 +26,26 @@
       "pct": 0.0469
     },
     "DX-Y.NYB": {
-      "price": 106.326,
-      "change": 0.034,
-      "pct": 0.03
+      "price": 106.306,
+      "change": 0.014,
+      "pct": 0.01
     },
     "^VIX": {
       "price": 17.39,
       "change": -2.99,
       "pct": -14.67
+    },
+    "^TWII": {
+      "price": 39406.25,
+      "change": 968.87,
+      "pct": 2.5206,
+      "as_of": "2026-12-21",
+      "time": "10:48:00",
+      "fetched_at": "2026-12-21T11:49:48+09:00"
     }
   },
-  "errors": [
-    "^TWII: twse: timeout: The read operation timed out"
-  ],
-  "fetched_at": "2026-12-21T11:44:33+09:00",
+  "errors": [],
+  "fetched_at": "2026-12-21T11:49:48+09:00",
   "jpy_carry": {
     "peak_3mo": 162.14,
     "warn_level": 157.28,
