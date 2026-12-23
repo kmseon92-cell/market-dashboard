@@ -1,19 +1,19 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 27728.5,
-      "change": -86.0,
-      "pct": -0.31
+      "price": 27726.0,
+      "change": -88.5,
+      "pct": -0.32
     },
     "CL=F": {
-      "price": 84.17,
-      "change": -0.17,
-      "pct": -0.2
+      "price": 84.15,
+      "change": -0.19,
+      "pct": -0.23
     },
     "JPY=X": {
-      "price": 161.67,
-      "change": 0.0,
-      "pct": 0.0
+      "price": 161.68,
+      "change": 0.01,
+      "pct": 0.01
     },
     "^TNX": {
       "price": 5.028,
@@ -21,25 +21,31 @@
       "pct": 0.3393
     },
     "^TYX": {
-      "price": 5.427,
-      "change": 0.017,
-      "pct": 0.2539
+      "price": 5.428,
+      "change": 0.018,
+      "pct": 0.2695
     },
     "DX-Y.NYB": {
-      "price": 106.17,
-      "change": 0.061,
-      "pct": 0.06
+      "price": 106.182,
+      "change": 0.073,
+      "pct": 0.07
     },
     "^VIX": {
       "price": 17.35,
       "change": 0.35,
       "pct": 2.06
+    },
+    "^TWII": {
+      "price": 37810.57,
+      "change": -856.92,
+      "pct": -2.2161,
+      "as_of": "2026-12-23",
+      "time": "10:04:00",
+      "fetched_at": "2026-12-23T11:05:06+09:00"
     }
   },
-  "errors": [
-    "^TWII: twse: JSONDecodeError: Expecting value: line 22 column 1 (char 21)"
-  ],
-  "fetched_at": "2026-12-23T11:00:02+09:00",
+  "errors": [],
+  "fetched_at": "2026-12-23T11:05:06+09:00",
   "jpy_carry": {
     "peak_3mo": 162.14,
     "warn_level": 157.28,
