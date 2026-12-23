@@ -1,14 +1,39 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 27843.75,
-      "change": 29.25,
-      "pct": 0.11
+      "price": 27830.0,
+      "change": 15.5,
+      "pct": 0.06
+    },
+    "JPY=X": {
+      "price": 161.7,
+      "change": 0.03,
+      "pct": 0.02
     },
     "^TNX": {
       "price": 5.016,
       "change": 0.005,
       "pct": 0.0998
+    },
+    "^TYX": {
+      "price": 5.411,
+      "change": 0.001,
+      "pct": 0.0195
+    },
+    "DX-Y.NYB": {
+      "price": 106.322,
+      "change": 0.213,
+      "pct": 0.2
+    },
+    "^VIX": {
+      "price": 17.35,
+      "change": 0.0,
+      "pct": 0.0
+    },
+    "CL=F": {
+      "price": 83.06,
+      "change": -1.28,
+      "pct": -1.52
     },
     "^TWII": {
       "price": 37271.13,
@@ -16,20 +41,15 @@
       "pct": -3.6112,
       "as_of": "2026-12-23",
       "time": "13:33:00",
-      "fetched_at": "2026-12-23T16:41:22+09:00"
+      "fetched_at": "2026-12-23T16:46:26+09:00"
     }
   },
-  "errors": [
-    "CL=F: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "CL=F: investing: https://uk.investing.com/commodities/crude-oil: HTTPError: HTTP Error 403: Forbidden",
-    "JPY=X: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "JPY=X: investing: https://uk.investing.com/currencies/usd-jpy: HTTPError: HTTP Error 403: Forbidden",
-    "^TYX: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "^TYX: investing: https://uk.investing.com/rates-bonds/u.s.-30-year-bond-yield: HTTPError: HTTP Error 403: Forbidden",
-    "DX-Y.NYB: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "DX-Y.NYB: investing: https://uk.investing.com/indices/usdollar: HTTPError: HTTP Error 403: Forbidden",
-    "^VIX: yahoo: HTTPError: HTTP Error 429: Too Many Requests",
-    "^VIX: investing: https://uk.investing.com/indices/volatility-s-p-500: HTTPError: HTTP Error 403: Forbidden"
-  ],
-  "fetched_at": "2026-12-23T16:41:22+09:00"
+  "errors": [],
+  "fetched_at": "2026-12-23T16:46:26+09:00",
+  "jpy_carry": {
+    "peak_3mo": 162.14,
+    "warn_level": 157.28,
+    "drop_pct": -0.27,
+    "warning": false
+  }
 }
