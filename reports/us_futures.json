@@ -1,14 +1,14 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 28068.75,
-      "change": -73.75,
-      "pct": -0.26
+      "price": 28072.0,
+      "change": -70.5,
+      "pct": -0.25
     },
     "CL=F": {
-      "price": 81.15,
-      "change": -0.14,
-      "pct": -0.17
+      "price": 81.17,
+      "change": -0.12,
+      "pct": -0.15
     },
     "JPY=X": {
       "price": 161.83,
@@ -16,30 +16,36 @@
       "pct": 0.0
     },
     "^TNX": {
-      "price": 5.02,
-      "change": -0.008,
-      "pct": -0.1591
+      "price": 5.022,
+      "change": -0.006,
+      "pct": -0.1193
     },
     "^TYX": {
-      "price": 5.415,
-      "change": -0.012,
-      "pct": -0.1758
+      "price": 5.418,
+      "change": -0.009,
+      "pct": -0.1289
     },
     "DX-Y.NYB": {
-      "price": 106.318,
-      "change": -0.047,
+      "price": 106.325,
+      "change": -0.04,
       "pct": -0.04
     },
     "^VIX": {
       "price": 15.68,
       "change": -1.67,
       "pct": -9.63
+    },
+    "^TWII": {
+      "price": 37869.32,
+      "change": 598.19,
+      "pct": 1.605,
+      "as_of": "2026-12-24",
+      "time": "09:20:00",
+      "fetched_at": "2026-12-24T10:20:16+09:00"
     }
   },
-  "errors": [
-    "^TWII: twse: timeout: The read operation timed out"
-  ],
-  "fetched_at": "2026-12-24T10:15:10+09:00",
+  "errors": [],
+  "fetched_at": "2026-12-24T10:20:16+09:00",
   "jpy_carry": {
     "peak_3mo": 162.14,
     "warn_level": 157.28,
