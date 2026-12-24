@@ -1,39 +1,29 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "signal": {
-  "status": "neutral",
-  "label": "⚪ 중립",
-  "deposit": 885728.7,
-  "deposit_delta": 13787.699999999953,
+  "status": "outflow",
+  "label": "📉 자금 이탈 지속 (1일 연속 감소)",
+  "deposit": 880554.1,
+  "deposit_delta": -5174.900000000023,
   "down_streak": 0,
-  "deposit_drop_pct": -36.6,
-  "uncl": 8450.2,
+  "deposit_drop_pct": -37.0,
+  "uncl": 8604.6,
   "uncl_peak": 10749.0,
-  "uncl_drop_pct": -21.4,
-  "bandae": 41.0,
-  "bandae_peak_10d": 206.2,
-  "bandae_pct": 0.48519561667179467,
+  "uncl_drop_pct": -19.9,
+  "bandae": 35.0,
+  "bandae_peak_10d": 68.3,
+  "bandae_pct": 0.4067591753248262,
   "bandae_climax_passed": false,
   "bandae_record_60d": false,
   "bandae_near_record": false,
   "bandae_record_bar": null,
   "climax": null,
   "climax_spike": null,
-  "credit": 258497.0,
+  "credit": 259358.0,
   "credit_peak": 386328.0,
-  "credit_drop_pct": -33.1
+  "credit_drop_pct": -32.9
  },
  "history": [
-  {
-   "date": "2026-08-12",
-   "bandae": 57.3,
-   "bandae_pct": 0.6,
-   "credit": 304188.0,
-   "deposit": 999765.0,
-   "futs": 417995.0,
-   "kospi": 6579.04,
-   "uncl": 9244.0
-  },
   {
    "date": "2026-08-13",
    "bandae": 50.0,
@@ -908,20 +898,30 @@
    "date": "2026-12-21",
    "bandae": 37.6,
    "bandae_pct": 0.4,
+   "credit": 258497.0,
    "deposit": 871941.0,
    "futs": 290695.0,
-   "uncl": 8478.0,
-   "credit": 258497.0,
-   "kospi": 5290.34
+   "kospi": 5290.34,
+   "uncl": 8478.0
   },
   {
    "date": "2026-12-22",
-   "deposit": 885728.7,
-   "futs": 296819.8,
-   "uncl": 8450.2,
    "bandae": 41.0,
-   "bandae_pct": 0.5
+   "bandae_pct": 0.5,
+   "deposit": 885729.0,
+   "futs": 296820.0,
+   "uncl": 8450.0,
+   "credit": 259358.0,
+   "kospi": 5173.41
+  },
+  {
+   "date": "2026-12-23",
+   "deposit": 880554.1,
+   "futs": 290155.6,
+   "uncl": 8604.6,
+   "bandae": 35.0,
+   "bandae_pct": 0.4
   }
  ],
- "fetched_at": "2026-12-23T15:10:07"
+ "fetched_at": "2026-12-24T15:10:06"
 }
