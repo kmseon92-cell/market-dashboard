@@ -1,55 +1,85 @@
-<!-- updated: 2026-12-24 06:30 -->
+<!-- updated: 2026-12-25 06:30 -->
 🇺🇸 <b>미국 주식 데일리 스캔</b>
-📅 2026-12-24
+📅 2026-12-25
 ━━━━━━━━━━━━━━━
-다우 +0.68% | 나스닥 +1.16% | S&P500 +0.86% | 러셀2000 +0.45% | 필반도체 +1.74% | WTI $81.26 | 환율 1,338원
+다우 +0.88% | 나스닥 +0.63% | S&P500 +0.72% | 러셀2000 +0.47% | 필반도체 -0.88% | WTI $80.93 | 환율 1,333원
 
-📈 <b>52주 신고가 (14종목)</b>
+📈 <b>52주 신고가 (30종목)</b>
 
 <b>〈기술〉</b>
   <b>ANET</b> Arista Networks Inc
-    $231.83 (+2.4%) | $292.9B
+    $234.54 (+1.2%) | $296.3B
+  <b>ANT</b> Anthropic PBC
+    $157.05 (+2.7%) | $2.1T
   <b>CSCO</b> Cisco Systems Inc
-    $131.06 (+0.3%) | $516.7B
+    $133.23 (+1.6%) | $525.2B
+  <b>PANW</b> Palo Alto Networks Inc
+    $500.95 (+0.9%) | $411.3B
+  <b>SHOP</b> Shopify Inc
+    $179.99 (+0.8%) | $231.6B
   <b>FTNT</b> Fortinet Inc
-    $199.41 (+1.4%) | $146.5B
+    $202.14 (+1.4%) | $148.5B
+  <b>MAAS</b> Maase Inc 🔥
+    $24.30 (+18.9%) | $10.6B
+  <b>NET</b> Cloudflare Inc
+    $396.92 (+0.4%) | $141.3B
   <b>RBRK</b> Rubrik Inc
-    $141.25 (+0.6%) | $29.6B
+    $142.82 (+1.1%) | $29.9B
+  <b>S</b> SentinelOne Inc
+    $34.57 (+0.7%) | $12.0B
   <b>STRC</b> Strategy Inc - VR PRF PERPETUAL USD 100 - Ser A
-    $98.46 (+0.1%) | $26.0B
+    $98.76 (+0.4%) | $26.1B
 
 <b>〈커뮤니케이션〉</b>
   <b>DIS</b> Walt Disney Co
-    $134.94 (+2.1%) | $230.5B
+    $136.27 (+1.0%) | $232.8B
   <b>GSAT</b> Globalstar Inc
-    $87.64 (-0.0%) | $11.4B
+    $87.77 (+0.1%) | $11.4B
+  <b>LLYVA</b> Liberty Live Holdings Inc
+    $114.25 (+1.6%) | $10.7B
   <b>LLYVK</b> Liberty Live Holdings Inc
-    $115.21 (+0.6%) | $10.5B
+    $116.64 (+1.2%) | $10.7B
+  <b>LYV</b> Live Nation Entertainment Inc
+    $197.50 (+0.8%) | $46.5B
+  <b>TKO</b> TKO Group Holdings Inc
+    $227.05 (+1.4%) | $42.8B
+
+<b>〈금융〉</b>
+  <b>MA</b> Mastercard Incorporated
+    $685.49 (+1.8%) | $597.2B
+  <b>V</b> Visa Inc
+    $447.41 (+1.5%) | $829.0B
+
+<b>〈헬스케어〉</b>
+  <b>TMO</b> Thermo Fisher Scientific Inc
+    $728.27 (+1.2%) | $269.8B
+  <b>GKOS</b> Glaukos Corp
+    $279.22 (-0.1%) | $16.5B
+  <b>HNGE</b> Hinge Health Inc
+    $131.26 (+0.1%) | $10.7B
 
 <b>〈부동산〉</b>
   <b>AHR</b> American Healthcare REIT Inc
-    $65.04 (+1.1%) | $15.2B
+    $66.31 (+1.9%) | $15.5B
+  <b>AMT</b> American Tower Corp
+    $204.29 (+1.6%) | $94.7B
+  <b>JAN</b> Janus Living Inc
+    $36.66 (+1.0%) | $12.3B
   <b>WELL</b> Welltower Inc
-    $262.81 (+1.6%) | $192.8B
+    $266.81 (+1.5%) | $195.7B
 
-<b>〈필수소비재〉</b>
-  <b>COKE</b> Coca-Cola Consolidated Inc
-    $223.70 (+0.2%) | $14.9B
+<b>〈유틸리티〉</b>
+  <b>BIP</b> Brookfield Infrastructure Partners Inc
+    $50.94 (+1.1%) | $40.2B
 
 <b>〈산업재〉</b>
   <b>CR</b> Crane Co
-    $231.49 (+1.4%) | $13.4B
+    $232.79 (+0.6%) | $13.5B
 
-<b>〈헬스케어〉</b>
-  <b>GKOS</b> Glaukos Corp
-    $279.45 (+1.6%) | $16.5B
-  <b>THC</b> Tenet Healthcare Corp
-    $311.39 (+0.8%) | $24.8B
-
-🚀 <b>8% 이상 급등 (1종목)</b>
-
-<b>〈기술〉</b>
-  <b>ANT</b> Anthropic PBC
-    $152.89 (+10.9%) | $2.0T
+<b>〈에너지〉</b>
+  <b>PBA</b> Pembina Pipeline Corp
+    $52.54 (+1.0%) | $30.6B
+  <b>TRGP</b> Targa Resources Corp
+    $316.52 (+1.7%) | $67.9B
 
 
