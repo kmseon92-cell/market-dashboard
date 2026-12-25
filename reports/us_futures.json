@@ -11,9 +11,9 @@
       "pct": -0.81
     },
     "JPY=X": {
-      "price": 161.93,
-      "change": -0.01,
-      "pct": -0.0062
+      "price": 161.97,
+      "change": 0.03,
+      "pct": 0.02
     },
     "^TNX": {
       "price": 5.028,
@@ -34,22 +34,16 @@
       "price": 14.82,
       "change": -0.86,
       "pct": -5.48
-    },
-    "^TWII": {
-      "price": 38040.02,
-      "change": 768.89,
-      "pct": 2.063,
-      "as_of": "2026-12-24",
-      "time": "13:33:00",
-      "fetched_at": "2026-12-25T14:59:22+09:00"
     }
   },
-  "errors": [],
-  "fetched_at": "2026-12-25T14:59:22+09:00",
+  "errors": [
+    "^TWII: twse: URLError: <urlopen error [Errno 54] Connection reset by peer>"
+  ],
+  "fetched_at": "2026-12-25T15:04:30+09:00",
   "jpy_carry": {
     "peak_3mo": 162.14,
     "warn_level": 157.28,
-    "drop_pct": -0.13,
+    "drop_pct": -0.11,
     "warning": false
   }
 }
