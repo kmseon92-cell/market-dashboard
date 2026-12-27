@@ -1883,6 +1883,72 @@ if us_summary:
     st.divider()
 
 
+# 🌐 글로벌 시가총액 TOP30 — 맥미니 global-mcap/fetch.py가 매일 07:10/16:20 발행
+GLOBAL_MCAP_KR = {
+    "AAPL": "애플", "GOOG": "알파벳(구글)", "MSFT": "마이크로소프트", "NVDA": "엔비디아", "AMZN": "아마존",
+    "SPCX": "스페이스X", "ANT": "앤트로픽", "AVGO": "브로드컴", "META": "메타", "TSM": "TSMC",
+    "2222.SR": "사우디 아람코", "TSLA": "테슬라", "BRK-B": "버크셔 해서웨이", "LLY": "일라이 릴리",
+    "WMT": "월마트", "005930.KS": "삼성전자", "MU": "마이크론", "V": "비자", "JPM": "JP모건", "AMD": "AMD",
+    "XOM": "엑슨모빌", "000660.KS": "SK하이닉스", "JNJ": "존슨앤드존슨", "MA": "마스터카드", "CSCO": "시스코",
+    "ASML": "ASML", "ABBV": "애브비", "PLTR": "팔란티어", "COST": "코스트코", "601939.SS": "중국건설은행",
+    "TCEHY": "텐센트", "PANW": "팔로알토", "CVX": "셰브론", "PG": "P&G", "KO": "코카콜라",
+    "601288.SS": "중국농업은행", "688825.SS": "CXMT", "RO.SW": "로슈", "ORCL": "오라클",
+    "NFLX": "넷플릭스", "HD": "홈디포", "BAC": "뱅크오브아메리카", "1398.HK": "중국공상은행",
+    "BABA": "알리바바", "INTC": "인텔",
+}
+
+
+def render_global_mcap() -> None:
+    text = _report_text("global_mcap.json")
+    if text is None:
+        st.caption("_아직 업데이트 안 됨_")
+        return
+    d = json.loads(text)
+    fx = d.get("usdkrw")
+
+    def _row(r: dict) -> str:
+        kr = r["symbol"].endswith((".KS", ".KQ"))
+        pct = r.get("pct")
+        color = "#888" if not pct else ("#ef4444" if pct > 0 else "#3b82f6")
+        won = f"{r['mcap_usd'] * fx / 1e12:,.0f}조" if fx else "—"
+        name = html.escape(GLOBAL_MCAP_KR.get(r["symbol"], r["name"]))
+        return (
+            f'<tr style="border-top:1px solid #eee;{"background:#fff9c4;" if kr else ""}">'
+            f'<td style="padding:5px 6px;text-align:right;color:#666;">{r["rank"]}</td>'
+            f'<td style="padding:5px 6px;font-weight:700;">{r["flag"]} {name}</td>'
+            f'<td style="padding:5px 6px;text-align:right;white-space:nowrap;">${r["mcap_usd"] / 1e12:.2f}T</td>'
+            f'<td style="padding:5px 6px;text-align:right;white-space:nowrap;">{won}</td>'
+            f'<td style="padding:5px 6px;text-align:right;color:{color};font-weight:700;">'
+            f'{"—" if pct is None else f"{pct:+.2f}%"}</td></tr>'
+        )
+
+    head = "".join(
+        f'<th style="padding:5px 6px;text-align:{a};">{t}</th>'
+        for t, a in (("#", "right"), ("기업", "left"), ("시총", "right"), ("원화", "right"), ("등락", "right"))
+    )
+    rows = d["rows"]
+    for i, col in enumerate(st.columns(3)):
+        with col:
+            st.markdown(
+                '<div style="border:1px solid #2a2a2a;border-radius:10px;padding:8px;margin-bottom:10px;'
+                'background:#fff;overflow-x:auto;"><table style="width:100%;border-collapse:collapse;'
+                f'font-size:0.9rem;color:#000;"><thead><tr style="background:#f3f4f6;">{head}</tr></thead>'
+                f'<tbody>{"".join(_row(r) for r in rows[i * 10:i * 10 + 10])}</tbody></table></div>',
+                unsafe_allow_html=True,
+            )
+    fx_txt = f" · 원/달러 {fx:,.1f}" if fx else ""
+    st.markdown(
+        f'<div style="font-size:0.8rem;color:#666;">{d["fetched_at"][:16].replace("T", " ")} 기준{fx_txt}'
+        f' · 등락은 각 시장 최근 거래일 · 삼성전자는 우선주 포함 · 출처 companiesmarketcap'
+        f'{_stale_badge(d["fetched_at"])}</div>',
+        unsafe_allow_html=True,
+    )
+
+
+st.subheader("🌐 글로벌 시가총액 TOP 30")
+render_global_mcap()
+st.divider()
+
 # 🏦 CME FedWatch — 12개월 FOMC 금리 경로
 # Streamlit Cloud의 IP에서 investing.com이 차단되므로 맥미니에서 미리 fetch한
 # reports/fedwatch.json을 읽기. fetcher는 ~/Projects/bumgorae/fedwatch/fetch.py.
