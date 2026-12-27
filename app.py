@@ -39,6 +39,25 @@ def check_password():
 
 check_password()
 
+
+def select_view() -> str:
+    """대시보드/비전보드 전환. ?view=vision 으로 바로 열 수 있다."""
+    views = {"dashboard": "🐳 대시보드", "vision": "🎯 2027 비전보드"}
+    start = 1 if st.query_params.get("view") == "vision" else 0
+    view = st.radio("화면", list(views), index=start, format_func=views.get,
+                    horizontal=True, label_visibility="collapsed", key="view_radio")
+    if view == "vision":
+        st.query_params["view"] = "vision"
+    elif "view" in st.query_params:
+        del st.query_params["view"]
+    return view
+
+
+if select_view() == "vision":
+    import vision
+    vision.render()
+    st.stop()  # 아래 대시보드(시세·리포트)는 실행하지 않는다
+
 REFRESH_SEC = 60
 
 TICKERS = {
@@ -770,7 +789,35 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.title("🐳 범고래 프로젝트")
+title_col, clock_col = st.columns([3, 2], vertical_alignment="center")
+title_col.title("🐳 범고래 프로젝트")
+with clock_col:
+    # 실시간 시계(KST) — 브라우저 JS로 돌려 서버 rerun 없음 (2026-12-28 Dave 요청)
+    st.html(
+        """
+        <div id="bumg-clock" style="text-align:right;font-size:1.25rem;font-weight:700;
+             font-variant-numeric:tabular-nums;min-height:1.6em;"></div>
+        <script>
+        (() => {
+          const tick = () => {
+            const el = document.getElementById("bumg-clock");
+            if (!el) return;
+            const p = Object.fromEntries(new Intl.DateTimeFormat("ko-KR", {
+              timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit",
+              weekday: "short", hour: "2-digit", minute: "2-digit", second: "2-digit",
+              hourCycle: "h23",
+            }).formatToParts(new Date()).map(x => [x.type, x.value]));
+            el.textContent = `${p.year}.${p.month}.${p.day} (${p.weekday}) ` +
+                             `${p.hour}:${p.minute}:${p.second}`;
+          };
+          clearInterval(window.__bumgClock);
+          tick();
+          window.__bumgClock = setInterval(tick, 1000);
+        })();
+        </script>
+        """,
+        unsafe_allow_javascript=True,
+    )
 
 # ── 코스피 9000 매도 목표 배너 (2026-09-10 Dave 지시) ──────────────────────
 KOSPI_SELL_TARGET = 9000
