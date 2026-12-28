@@ -27,6 +27,7 @@ def check_password():
     def on_submit():
         if st.session_state.get("pw_input") == secret:
             st.query_params["auth"] = token
+            st.query_params["view"] = "vision"  # 로그인 직후엔 비전보드부터 (아침 타자)
         else:
             st.session_state["pw_wrong"] = True
 

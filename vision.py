@@ -9,6 +9,7 @@
    "items": [{"photo": "a.jpg", "text": "캡션"}, {"text": "문구", "style": "pink"}, {}]}
 items는 SLOTS 순서대로 콜라주 자리에 들어간다({} = 빈 자리). "pos": [x,y,w,h,각도]로 개별 지정, "top": true면 가운데 사진보다 위. "size": 글자 크기(보드 너비 %).
 PC(900px↑)는 "wide": [x,y,w,h,각도](16:9 보드 기준 %)·"wide_size"·"wide_z"로 가로 배치, wide 없는 칸은 PC에서 숨김.
+보드 밑 "아침 타자"는 style이 strip인 문구를 순서대로 따라 치는 칸(기록은 그 브라우저 localStorage에만 저장).
 로컬에서는 secrets가 없으면 ../vision-board/ (루트 .gitignore)를 읽는다.
 """
 import base64
@@ -73,7 +74,100 @@ CSS = """<style>
 .vb-has-wide .vb-nowide{display:none}
 .vb-has-wide .vb-txt[style*="--ws"]{font-size:calc(var(--ws)*var(--u))!important}
 }
+.vt{max-width:760px;margin:34px auto 60px;padding:26px 24px;background:#fff;color:#111;border-radius:14px;
+  box-shadow:0 2px 14px rgba(0,0,0,.18);text-align:center}
+.vt-top{display:flex;justify-content:space-between;font-size:.9rem;color:#777;margin-bottom:16px}
+.vt-line{font:700 clamp(1.05rem,3.4vw,1.55rem)/1.7 "Gowun Batang",AppleMyungjo,Batang,serif;color:#c4beb6;word-break:keep-all}
+.vt-line .ok{color:#111}.vt-line .no{color:#d33;background:#fde4e4}.vt-line .now{border-bottom:2px solid #a87870}
+.vt-in{width:100%;box-sizing:border-box;margin-top:14px;padding:12px 14px;border:1.5px solid #d8d2ca;border-radius:10px;
+  background:#faf8f5;color:#111;text-align:center;font:400 max(16px,1.1rem)/1.5 "Gowun Batang",serif;outline:none}
+.vt-in:focus{border-color:#a87870}
+.vt-msg{min-height:1.6em;margin-top:12px;color:#7a5a54}
+.vt-btn{margin:10px 5px 0;padding:8px 16px;border:1px solid #d8d2ca;border-radius:999px;background:#fff;color:#111;cursor:pointer}
+.vt [hidden]{display:none!important}
 </style>"""
+
+TYPING_HTML = """<div class="vt" id="vt" data-lines="__LINES__">
+<div class="vt-top"><span id="vt-step"></span><span id="vt-streak"></span></div>
+<div class="vt-line" id="vt-line"></div>
+<input class="vt-in" id="vt-in" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="위 문장을 따라 쳐봐">
+<div class="vt-msg" id="vt-msg"></div>
+<button class="vt-btn" id="vt-again" hidden>한 번 더</button><button class="vt-btn" id="vt-dash" hidden>대시보드로 →</button>
+</div>
+<script>
+(() => {
+  const $ = id => document.getElementById(id), box = $("vt");
+  if (!box || box.dataset.on) return;
+  box.dataset.on = "1";
+  const lines = JSON.parse(box.dataset.lines), inp = $("vt-in"), KEY = "vb-typing";
+  const day = back => new Date(Date.now() - back * 864e5).toLocaleDateString("sv-SE", {timeZone: "Asia/Seoul"});
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+  const hangul = c => /[\u3131-\u3163\uac00-\ud7a3]/.test(c);
+  // 두벌식 타수: 겹모음·겹받침은 2타
+  const strokes = t => [...t].reduce((n, c) => {
+    const k = c.charCodeAt(0) - 0xac00;
+    if (k < 0 || k > 11171) return n + 1;
+    const v = Math.floor(k / 28) % 21, f = k % 28;
+    return n + 1 + ([9,10,11,14,15,16,19].includes(v) ? 2 : 1) + (f ? ([3,5,6,9,10,11,12,13,14,15,18].includes(f) ? 2 : 1) : 0);
+  }, 0);
+  let step = 0, t0 = 0, ms = 0, keys = 0;
+  const streak = () => {
+    const days = new Set(load().days || []);
+    let n = 0, i = days.has(day(0)) ? 0 : 1;
+    while (days.has(day(i))) { n++; i++; }
+    $("vt-streak").textContent = n ? "🔥 " + n + "일 연속" : "";
+    return n;
+  };
+  const draw = () => {
+    const want = [...lines[step]], got = [...inp.value];
+    $("vt-line").replaceChildren(...want.map((c, i) => {
+      const s = document.createElement("span");
+      s.textContent = c;
+      if (i < got.length) {
+        // 마지막 한글은 아직 조합 중일 수 있어 틀림 표시를 미룬다
+        if (got[i] === c) s.className = "ok";
+        else s.className = i === got.length - 1 && hangul(got[i]) ? "now" : "no";
+      } else if (i === got.length) s.className = "now";
+      return s;
+    }));
+    $("vt-step").textContent = "아침 타자 " + (step + 1) + " / " + lines.length;
+  };
+  const finish = () => {
+    const d = load(), speed = Math.round(keys / (ms / 60000)), best = speed > (d.best || 0);
+    d.days = [...new Set([...(d.days || []), day(0)])].slice(-800);
+    d.best = Math.max(d.best || 0, speed);
+    try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
+    streak();
+    inp.hidden = true; inp.blur();
+    $("vt-step").textContent = "오늘 완료 ✅";
+    $("vt-line").replaceChildren(...lines.map(l => {
+      const e = document.createElement("div"); e.className = "ok"; e.textContent = l; return e; }));
+    $("vt-msg").textContent = "분당 " + speed + "타" + (best ? " · 최고 기록!" : " · 최고 " + d.best + "타");
+    $("vt-again").hidden = $("vt-dash").hidden = false;
+  };
+  const check = composing => {
+    if (inp.value && !t0) t0 = performance.now();
+    draw();
+    if (composing || inp.value.trimEnd() !== lines[step]) return;
+    ms += Math.max(performance.now() - t0, 1); keys += strokes(lines[step]); t0 = 0;
+    inp.value = "";
+    if (++step < lines.length) draw(); else finish();
+  };
+  const start = () => {
+    step = ms = keys = t0 = 0; inp.value = ""; inp.hidden = false;
+    $("vt-again").hidden = $("vt-dash").hidden = true;
+    $("vt-msg").textContent = (load().days || []).includes(day(0)) ? "오늘은 이미 했어 👍" : "";
+    draw(); streak();
+  };
+  inp.addEventListener("input", e => check(e.isComposing));
+  inp.addEventListener("compositionend", () => check(false));
+  inp.addEventListener("paste", e => { e.preventDefault(); $("vt-msg").textContent = "붙여넣기는 반칙 ㅋㅋ"; });
+  $("vt-again").addEventListener("click", () => { start(); inp.focus(); });
+  $("vt-dash").addEventListener("click", () => { const r = document.querySelector('[data-testid="stRadio"] input[type=radio]'); if (r) r.click(); });
+  start();
+  if (innerWidth >= 900) inp.focus({preventScroll: true});
+})();
+</script>"""
 
 
 def _secret(name: str) -> str:
@@ -179,3 +273,7 @@ def render() -> None:
         f'<div class="vb-wrap"><div class="vb-board">{pieces}</div></div></div>', unsafe_allow_html=True)
     if failed:
         st.warning("못 불러온 사진: " + ", ".join(failed))
+    lines = [" ".join(it["text"].split()) for it in items if it.get("style") == "strip" and it.get("text")]
+    if lines:
+        st.html(TYPING_HTML.replace("__LINES__", html.escape(json.dumps(lines, ensure_ascii=False))),
+                unsafe_allow_javascript=True)
