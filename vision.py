@@ -82,7 +82,7 @@ def _get(path: str) -> bytes:
     return urllib.request.urlopen(req, timeout=10).read()
 
 
-@st.cache_data(ttl=300, show_spinner=False)
+@st.cache_data(ttl=10, show_spinner=False)
 def _load_board() -> dict:
     return json.loads(_get("vision.json"))
 
