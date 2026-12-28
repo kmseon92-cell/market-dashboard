@@ -60,7 +60,7 @@ CSS = """<style>
 .vb-s-rose{background:#f1efed;color:#a87870}
 .vb-s-rose .vb-txt{font-family:Georgia,serif;font-size:calc(4.2*var(--u));font-weight:700;text-align:left}
 .vb-s-strip{background:#fff;color:#111}
-.vb-s-strip .vb-txt{padding:0;white-space:nowrap;font:700 calc(2.35*var(--u))/1 "Gowun Batang",Georgia,AppleMyungjo,Batang,serif}
+.vb-s-strip .vb-txt{padding:0;-webkit-text-stroke:.045em currentColor;paint-order:stroke fill;white-space:nowrap;font:700 calc(2.35*var(--u))/1 "Gowun Batang",Georgia,AppleMyungjo,Batang,serif}
 .vb-s-green{background:#4f6b45;color:#fff}.vb-s-green .vb-txt{font-family:Georgia,serif}
 .vb-txt[style*="--fs"]{font-size:calc(var(--fs)*var(--u))!important}
 /* PC: 가로 콜라주(wide 좌표), 한 화면에 들어오게 높이 기준으로 폭 제한. 폰은 세로 유지 */
