@@ -8,6 +8,7 @@
   {"slogan": "...", "center": {"photo": "house.webp"},
    "items": [{"photo": "a.jpg", "text": "캡션"}, {"text": "문구", "style": "pink"}, {}]}
 items는 SLOTS 순서대로 콜라주 자리에 들어간다({} = 빈 자리). "pos": [x,y,w,h,각도]로 개별 지정, "top": true면 가운데 사진보다 위. "size": 글자 크기(보드 너비 %).
+PC(900px↑)는 "wide": [x,y,w,h,각도](16:9 보드 기준 %)·"wide_size"·"wide_z"로 가로 배치, wide 없는 칸은 PC에서 숨김.
 로컬에서는 secrets가 없으면 ../vision-board/ (루트 .gitignore)를 읽는다.
 """
 import base64
@@ -43,21 +44,34 @@ CSS = """<style>
 .vb-dday{opacity:.65}
 .vb-wrap{max-width:920px;margin:0 auto;container-type:inline-size}
 .vb-board{position:relative;aspect-ratio:4/5;overflow:hidden;background:#efeae4}
-.vb-item{position:absolute;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.22);
+.vb-board{--u:1cqw}
+.vb-item{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);
+  transform:rotate(var(--r));z-index:var(--z);overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.22);
   display:flex;align-items:center;justify-content:center}
 .vb-item img{width:100%;height:100%;object-fit:cover;display:block}
 .vb-cap{position:absolute;left:0;bottom:0;background:#fff;color:#111;padding:.3em .6em;
-  font-size:1.9cqw;font-weight:600}
-.vb-txt{padding:6% 9%;text-align:center;line-height:1.25;font-size:2.6cqw}
+  font-size:calc(1.9*var(--u));font-weight:600}
+.vb-txt{padding:6% 9%;text-align:center;line-height:1.25;font-size:calc(2.6*var(--u))}
 .vb-s-gray{background:#dfe3e6;color:#333}.vb-s-gray .vb-txt{font-weight:800;text-transform:uppercase}
-.vb-s-type{background:#fff;color:#111}.vb-s-type .vb-txt{font:700 6.4cqw/1 "Courier New",monospace}
-.vb-s-bold{background:#fff;color:#000}.vb-s-bold .vb-txt{font-size:4.2cqw;font-weight:900}
-.vb-s-pink{background:#f3d9d5;color:#3b2c2a}.vb-s-pink .vb-txt{font-family:Georgia,serif;font-size:2.8cqw}
+.vb-s-type{background:#fff;color:#111}.vb-s-type .vb-txt{font:700 calc(6.4*var(--u))/1 "Courier New",monospace}
+.vb-s-bold{background:#fff;color:#000}.vb-s-bold .vb-txt{font-size:calc(4.2*var(--u));font-weight:900}
+.vb-s-pink{background:#f3d9d5;color:#3b2c2a}.vb-s-pink .vb-txt{font-family:Georgia,serif;font-size:calc(2.8*var(--u))}
 .vb-s-rose{background:#f1efed;color:#a87870}
-.vb-s-rose .vb-txt{font-family:Georgia,serif;font-size:4.2cqw;font-weight:700;text-align:left}
+.vb-s-rose .vb-txt{font-family:Georgia,serif;font-size:calc(4.2*var(--u));font-weight:700;text-align:left}
 .vb-s-strip{background:#fff;color:#111}
-.vb-s-strip .vb-txt{padding:0;white-space:nowrap;font:700 2.35cqw/1 Georgia,serif}
+.vb-s-strip .vb-txt{padding:0;white-space:nowrap;font:700 calc(2.35*var(--u))/1 Georgia,serif}
 .vb-s-green{background:#4f6b45;color:#fff}.vb-s-green .vb-txt{font-family:Georgia,serif}
+.vb-txt[style*="--fs"]{font-size:calc(var(--fs)*var(--u))!important}
+/* PC: 가로 콜라주(wide 좌표), 한 화면에 들어오게 높이 기준으로 폭 제한. 폰은 세로 유지 */
+@media (min-width:900px){
+.vb-has-wide .vb-head{display:flex;gap:14px;justify-content:center;align-items:baseline;padding-bottom:18px}
+.vb-has-wide .vb-wrap{max-width:max(800px,min(100%,calc((100vh - 235px)*1.7778)))}
+.vb-has-wide .vb-board{aspect-ratio:16/9;overflow:visible;background:none;--u:.667cqw}
+.vb-has-wide .vb-item{left:var(--wx);top:var(--wy);width:var(--ww);height:var(--wh);
+  transform:rotate(var(--wr));z-index:var(--wz)}
+.vb-has-wide .vb-nowide{display:none}
+.vb-has-wide .vb-txt[style*="--ws"]{font-size:calc(var(--ws)*var(--u))!important}
+}
 </style>"""
 
 
@@ -116,12 +130,21 @@ def _item_html(item: dict, pos, z: int, failed: list) -> str:
         if text:
             inner += f'<div class="vb-cap">{text}</div>'
     elif text:
-        size = f' style="font-size:{float(item["size"])}cqw"' if item.get("size") else ""
+        fs, ws = item.get("size"), item.get("wide_size") or item.get("size")
+        size = (f' style="{f"--fs:{float(fs)};" if fs else ""}{f"--ws:{float(ws)}" if ws else ""}"'
+                if fs or ws else "")
         inner, bg = f'<div class="vb-txt"{size}>{text}</div>', ""
         style = item.get("style")
         cls = " vb-s-" + (style if style in ("gray", "type", "bold", "pink", "rose", "green", "strip") else "pink")
-    return (f'<div class="vb-item{cls}" style="left:{x}%;top:{y}%;width:{w}%;height:{h}%;'
-            f'transform:rotate({rot}deg);z-index:{z};{bg}">{inner}</div>')
+    pos_css = f"--x:{x}%;--y:{y}%;--w:{w}%;--h:{h}%;--r:{rot}deg;--z:{z};"
+    wide = item.get("wide")
+    if wide:
+        wx, wy, ww, wh, wr = wide
+        pos_css += (f"--wx:{wx}%;--wy:{wy}%;--ww:{ww}%;--wh:{wh}%;--wr:{wr}deg;"
+                    f"--wz:{item.get('wide_z', z)};")
+    else:
+        cls += " vb-nowide"
+    return f'<div class="vb-item{cls}" style="{pos_css}{bg}">{inner}</div>'
 
 
 def render() -> None:
@@ -146,11 +169,12 @@ def render() -> None:
     pieces = "".join(_item_html(it, slots[i % len(slots)], 60 + i if it.get("top") else i + 1, failed)
                      for i, it in enumerate(items))
     pieces += _item_html(board.get("center") or {}, CENTER, 50, failed)  # 가운데가 항상 맨 위
+    root = "vb-has-wide" if any(it.get("wide") for it in items) else ""
     today = datetime.now(ZoneInfo("Asia/Seoul")).date()
     st.markdown(
-        f'{CSS}<div class="vb-head"><div class="vb-slogan">'
+        f'{CSS}<div class="{root}"><div class="vb-head"><div class="vb-slogan">'
         f'{html.escape(board.get("slogan", ""))}</div>'
         f'<div class="vb-dday">{_dday(today)}</div></div>'
-        f'<div class="vb-wrap"><div class="vb-board">{pieces}</div></div>', unsafe_allow_html=True)
+        f'<div class="vb-wrap"><div class="vb-board">{pieces}</div></div></div>', unsafe_allow_html=True)
     if failed:
         st.warning("못 불러온 사진: " + ", ".join(failed))
