@@ -1,54 +1,48 @@
 {
   "quotes": {
     "NQ=F": {
-      "price": 28079.5,
-      "change": -193.0,
-      "pct": -0.68
+      "price": 28055.75,
+      "change": -216.75,
+      "pct": -0.77
     },
     "CL=F": {
-      "price": 80.94,
-      "change": 0.01,
-      "pct": 0.01
+      "price": 80.97,
+      "change": 0.04,
+      "pct": 0.05
     },
     "JPY=X": {
-      "price": 162.22,
-      "change": 0.3,
+      "price": 162.23,
+      "change": 0.31,
       "pct": 0.19
     },
     "^TNX": {
-      "price": 5.011,
-      "change": -0.021,
-      "pct": -0.4173
+      "price": 5.015,
+      "change": -0.017,
+      "pct": -0.3378
     },
     "^TYX": {
-      "price": 5.421,
-      "change": -0.015,
-      "pct": -0.2227
+      "price": 5.423,
+      "change": -0.013,
+      "pct": -0.1914
     },
     "DX-Y.NYB": {
-      "price": 106.298,
-      "change": 0.234,
+      "price": 106.297,
+      "change": 0.233,
       "pct": 0.22
     },
     "^VIX": {
       "price": 14.82,
       "change": 0.0,
       "pct": 0.0
-    },
-    "^TWII": {
-      "price": 37935.03,
-      "change": -104.99,
-      "pct": -0.276,
-      "as_of": "2026-12-28",
-      "time": "12:44:00",
-      "fetched_at": "2026-12-28T13:45:54+09:00"
     }
   },
-  "errors": [],
-  "fetched_at": "2026-12-28T13:45:54+09:00",
+  "errors": [
+    "^TWII: twse: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  ],
+  "fetched_at": "2026-12-28T13:51:03+09:00",
   "jpy_carry": {
-    "peak_3mo": 162.22,
-    "warn_level": 157.35,
+    "peak_3mo": 162.23,
+    "warn_level": 157.36,
     "drop_pct": 0.0,
     "warning": false
   }
