@@ -7,7 +7,7 @@
 비공개 리포 구조: vision.json + photos/*
   {"slogan": "...", "center": {"photo": "house.webp"},
    "items": [{"photo": "a.jpg", "text": "캡션"}, {"text": "문구", "style": "pink"}, {}]}
-items는 SLOTS 순서대로 콜라주 자리에 들어간다({} = 빈 자리). "pos": [x,y,w,h,각도]로 개별 지정 가능.
+items는 SLOTS 순서대로 콜라주 자리에 들어간다({} = 빈 자리). "pos": [x,y,w,h,각도]로 개별 지정, "top": true면 가운데 사진보다 위.
 로컬에서는 secrets가 없으면 ../vision-board/ (루트 .gitignore)를 읽는다.
 """
 import base64
@@ -55,6 +55,8 @@ CSS = """<style>
 .vb-s-pink{background:#f3d9d5;color:#3b2c2a}.vb-s-pink .vb-txt{font-family:Georgia,serif;font-size:2.8cqw}
 .vb-s-rose{background:#f1efed;color:#a87870}
 .vb-s-rose .vb-txt{font-family:Georgia,serif;font-size:4.2cqw;font-weight:700;text-align:left}
+.vb-s-strip{background:#fff;color:#111}
+.vb-s-strip .vb-txt{padding:0;white-space:nowrap;font:700 2.35cqw/1 Georgia,serif}
 .vb-s-green{background:#4f6b45;color:#fff}.vb-s-green .vb-txt{font-family:Georgia,serif}
 </style>"""
 
@@ -116,7 +118,7 @@ def _item_html(item: dict, pos, z: int, failed: list) -> str:
     elif text:
         inner, bg = f'<div class="vb-txt">{text}</div>', ""
         style = item.get("style")
-        cls = " vb-s-" + (style if style in ("gray", "type", "bold", "pink", "rose", "green") else "pink")
+        cls = " vb-s-" + (style if style in ("gray", "type", "bold", "pink", "rose", "green", "strip") else "pink")
     return (f'<div class="vb-item{cls}" style="left:{x}%;top:{y}%;width:{w}%;height:{h}%;'
             f'transform:rotate({rot}deg);z-index:{z};{bg}">{inner}</div>')
 
@@ -140,7 +142,7 @@ def render() -> None:
     slots = SLOTS + [SMALL_SLOT]
     items = list(board.get("items", []))
     items += [{}] * (len(slots) - len(items))
-    pieces = "".join(_item_html(it, slots[i % len(slots)], i + 1, failed)
+    pieces = "".join(_item_html(it, slots[i % len(slots)], 60 + i if it.get("top") else i + 1, failed)
                      for i, it in enumerate(items))
     pieces += _item_html(board.get("center") or {}, CENTER, 50, failed)  # 가운데가 항상 맨 위
     today = datetime.now(ZoneInfo("Asia/Seoul")).date()
