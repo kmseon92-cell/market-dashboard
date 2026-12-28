@@ -7,7 +7,7 @@
 비공개 리포 구조: vision.json + photos/*
   {"slogan": "...", "center": {"photo": "house.webp"},
    "items": [{"photo": "a.jpg", "text": "캡션"}, {"text": "문구", "style": "pink"}, {}]}
-items는 SLOTS 순서대로 콜라주 자리에 들어간다({} = 빈 자리). "pos": [x,y,w,h,각도]로 개별 지정, "top": true면 가운데 사진보다 위.
+items는 SLOTS 순서대로 콜라주 자리에 들어간다({} = 빈 자리). "pos": [x,y,w,h,각도]로 개별 지정, "top": true면 가운데 사진보다 위. "size": 글자 크기(보드 너비 %).
 로컬에서는 secrets가 없으면 ../vision-board/ (루트 .gitignore)를 읽는다.
 """
 import base64
@@ -116,7 +116,8 @@ def _item_html(item: dict, pos, z: int, failed: list) -> str:
         if text:
             inner += f'<div class="vb-cap">{text}</div>'
     elif text:
-        inner, bg = f'<div class="vb-txt">{text}</div>', ""
+        size = f' style="font-size:{float(item["size"])}cqw"' if item.get("size") else ""
+        inner, bg = f'<div class="vb-txt"{size}>{text}</div>', ""
         style = item.get("style")
         cls = " vb-s-" + (style if style in ("gray", "type", "bold", "pink", "rose", "green", "strip") else "pink")
     return (f'<div class="vb-item{cls}" style="left:{x}%;top:{y}%;width:{w}%;height:{h}%;'
