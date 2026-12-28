@@ -39,7 +39,7 @@ SMALL_SLOT = (26, 85, 24.5, 17, 1)  # 마지막 틈
 BLANKS = ("#d6cfc4", "#c9d3d6", "#e3d5d0", "#c5cdbd", "#dcd8d2")
 
 CSS = """<style>
-@import url("https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&display=swap");
 .vb-head{text-align:center;padding:0 0 14px}
 .vb-slogan{font-size:2rem;font-weight:800;line-height:1.3}
 .vb-dday{opacity:.65}
@@ -60,7 +60,7 @@ CSS = """<style>
 .vb-s-rose{background:#f1efed;color:#a87870}
 .vb-s-rose .vb-txt{font-family:Georgia,serif;font-size:calc(4.2*var(--u));font-weight:700;text-align:left}
 .vb-s-strip{background:#fff;color:#111}
-.vb-s-strip .vb-txt{padding:0;white-space:nowrap;font:800 calc(2.35*var(--u))/1 Georgia,"Nanum Myeongjo",AppleMyungjo,Batang,serif}
+.vb-s-strip .vb-txt{padding:0;white-space:nowrap;font:700 calc(2.35*var(--u))/1 "Gowun Batang",Georgia,AppleMyungjo,Batang,serif}
 .vb-s-green{background:#4f6b45;color:#fff}.vb-s-green .vb-txt{font-family:Georgia,serif}
 .vb-txt[style*="--fs"]{font-size:calc(var(--fs)*var(--u))!important}
 /* PC: 가로 콜라주(wide 좌표), 한 화면에 들어오게 높이 기준으로 폭 제한. 폰은 세로 유지 */
