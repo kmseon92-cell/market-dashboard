@@ -4,7 +4,7 @@
   "status": "neutral",
   "label": "⚪ 중립",
   "deposit": 871512.1,
-  "deposit_delta": 13942.400000000023,
+  "deposit_delta": 13942.099999999977,
   "down_streak": 2,
   "deposit_drop_pct": -37.6,
   "uncl": 8828.8,
@@ -19,9 +19,9 @@
   "bandae_record_bar": null,
   "climax": null,
   "climax_spike": null,
-  "credit": 260372.0,
+  "credit": 262865.0,
   "credit_peak": 386328.0,
-  "credit_drop_pct": -32.6
+  "credit_drop_pct": -32.0
  },
  "history": [
   {
@@ -908,18 +908,20 @@
    "date": "2026-12-24",
    "bandae": 87.0,
    "bandae_pct": 0.9,
-   "deposit": 857569.7,
-   "futs": 289045.8,
-   "uncl": 9369.9
+   "deposit": 857570.0,
+   "futs": 289046.0,
+   "uncl": 9370.0,
+   "credit": 262865.0,
+   "kospi": 5246.43
   },
   {
    "date": "2026-12-28",
+   "bandae": 144.4,
+   "bandae_pct": 1.6,
    "deposit": 871512.1,
    "futs": 290619.9,
-   "uncl": 8828.8,
-   "bandae": 144.4,
-   "bandae_pct": 1.6
+   "uncl": 8828.8
   }
  ],
- "fetched_at": "2026-12-29T15:11:25"
+ "fetched_at": "2026-12-29T17:10:12"
 }
