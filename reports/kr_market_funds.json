@@ -19,9 +19,9 @@
   "bandae_record_bar": null,
   "climax": null,
   "climax_spike": null,
-  "credit": 262865.0,
+  "credit": 262923.0,
   "credit_peak": 386328.0,
-  "credit_drop_pct": -32.0
+  "credit_drop_pct": -31.9
  },
  "history": [
   {
@@ -908,11 +908,11 @@
    "date": "2026-12-24",
    "bandae": 87.0,
    "bandae_pct": 0.9,
+   "credit": 262865.0,
    "deposit": 857570.0,
    "futs": 289046.0,
-   "uncl": 9370.0,
-   "credit": 262865.0,
-   "kospi": 5246.43
+   "kospi": 5246.43,
+   "uncl": 9370.0
   },
   {
    "date": "2026-12-28",
@@ -920,8 +920,10 @@
    "bandae_pct": 1.6,
    "deposit": 871512.1,
    "futs": 290619.9,
-   "uncl": 8828.8
+   "uncl": 8828.8,
+   "credit": 262923.0,
+   "kospi": 5139.09
   }
  ],
- "fetched_at": "2026-12-29T17:10:12"
+ "fetched_at": "2026-12-29T20:40:04"
 }
