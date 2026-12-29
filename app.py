@@ -924,7 +924,7 @@ def fetch_yf_ytd(symbols: tuple) -> dict:
                 sub = df[s][["Open", "High", "Low", "Close"]].dropna()
             else:
                 sub = df[["Open", "High", "Low", "Close"]].dropna()
-            if len(sub) >= 5:
+            if len(sub) >= 2:
                 result[s] = [
                     (float(o), float(h), float(l), float(c))
                     for o, h, l, c in sub.itertuples(index=False, name=None)
@@ -2509,7 +2509,7 @@ def fetch_kr_ytd(codes: tuple) -> dict:
                     sub = df[sym][["Open", "High", "Low", "Close"]].dropna()
                 else:
                     sub = df[["Open", "High", "Low", "Close"]].dropna()
-                if len(sub) >= 5:
+                if len(sub) >= 2:
                     result[c] = [
                         (float(o), float(h), float(l), float(cl))
                         for o, h, l, cl in sub.itertuples(index=False, name=None)
@@ -2604,7 +2604,7 @@ def fetch_us_ytd(tickers: tuple) -> dict:
                 sub = df[t][["Open", "High", "Low", "Close"]].dropna()
             else:
                 sub = df[["Open", "High", "Low", "Close"]].dropna()
-            if len(sub) >= 5:
+            if len(sub) >= 2:
                 result[t] = [
                     (float(o), float(h), float(l), float(c))
                     for o, h, l, c in sub.itertuples(index=False, name=None)
