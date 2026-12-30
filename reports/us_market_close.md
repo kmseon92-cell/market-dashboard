@@ -1,57 +1,77 @@
-<!-- updated: 2026-12-30 06:30 -->
+<!-- updated: 2026-12-31 06:30 -->
 🇺🇸 <b>미국 주식 데일리 스캔</b>
-📅 2026-12-30
+📅 2026-12-31
 ━━━━━━━━━━━━━━━
-다우 -0.05% | 나스닥 -0.59% | S&P500 -0.35% | 러셀2000 -0.23% | 필반도체 -1.92% | WTI $78.72 | 환율 1,331원
+다우 -0.97% | 나스닥 -0.83% | S&P500 -0.84% | 러셀2000 -1.52% | 필반도체 -1.52% | WTI $77.07 | 환율 1,335원
 
-📈 <b>52주 신고가 (16종목)</b>
+📈 <b>52주 신고가 (27종목)</b>
 
 <b>〈기술〉</b>
   <b>ANET</b> Arista Networks Inc
-    $232.72 (-0.8%) | $294.0B
+    $233.24 (+0.2%) | $294.7B
   <b>CSCO</b> Cisco Systems Inc
-    $134.95 (+2.1%) | $532.0B
+    $137.38 (+1.8%) | $541.6B
   <b>PANW</b> Palo Alto Networks Inc
-    $507.71 (+1.5%) | $416.8B
+    $522.92 (+3.0%) | $429.3B
+  <b>PLTR</b> Palantir Technologies Inc
+    $212.92 (+2.1%) | $513.0B
+  <b>CHKP</b> Check Point Software Technologies Ltd
+    $195.93 (+3.3%) | $20.0B
+  <b>FROG</b> JFrog Ltd
+    $124.63 (+3.4%) | $15.5B
   <b>FTNT</b> Fortinet Inc
-    $208.01 (+2.6%) | $152.8B
+    $214.82 (+3.3%) | $157.8B
   <b>GEN</b> Gen Digital Inc
-    $33.33 (+2.4%) | $19.8B
+    $34.86 (+4.6%) | $20.7B
+  <b>MSI</b> Motorola Solutions Inc
+    $573.65 (-0.0%) | $94.8B
   <b>NET</b> Cloudflare Inc
-    $397.54 (+0.9%) | $141.5B
-  <b>NTSK</b> Netskope Inc
-    $41.49 (+2.8%) | $17.3B
+    $417.01 (+4.9%) | $148.4B
+  <b>NTSK</b> Netskope Inc 🔥
+    $44.88 (+8.2%) | $18.7B
+  <b>OKTA</b> Okta Inc
+    $254.05 (+4.8%) | $44.5B
   <b>PTC</b> PTC Inc
-    $197.19 (+0.1%) | $21.5B
-  <b>RBRK</b> Rubrik Inc
-    $149.42 (+4.0%) | $31.3B
+    $197.14 (-0.0%) | $21.5B
+  <b>RBRK</b> Rubrik Inc 🔥
+    $164.62 (+10.2%) | $34.4B
   <b>S</b> SentinelOne Inc
-    $36.58 (+5.0%) | $12.7B
+    $39.41 (+7.7%) | $13.7B
+  <b>SAIL</b> Sailpoint Inc
+    $29.48 (+4.5%) | $17.0B
+  <b>STRC</b> Strategy Inc - VR PRF PERPETUAL USD 100 - Ser A
+    $99.21 (+0.4%) | $26.6B
   <b>VRSN</b> Verisign Inc
-    $349.15 (+1.7%) | $31.3B
+    $351.45 (+0.7%) | $31.5B
+  <b>ZS</b> Zscaler Inc
+    $304.39 (+3.6%) | $50.0B
 
 <b>〈헬스케어〉</b>
   <b>TMO</b> Thermo Fisher Scientific Inc
-    $729.65 (+0.3%) | $270.4B
+    $724.79 (-0.7%) | $268.6B
+  <b>ONC</b> BeOne Medicines Ltd ADR
+    $455.67 (+0.8%) | $48.0B
+
+<b>〈커뮤니케이션〉</b>
+  <b>CHT</b> Chunghwa Telecom ADR
+    $53.39 (+1.5%) | $41.4B
 
 <b>〈금융〉</b>
   <b>CME</b> CME Group Inc
-    $323.66 (+0.6%) | $115.8B
+    $324.22 (+0.2%) | $116.0B
 
 <b>〈필수소비재〉</b>
   <b>COKE</b> Coca-Cola Consolidated Inc
-    $232.82 (+0.2%) | $15.5B
+    $231.80 (-0.4%) | $15.4B
 
 <b>〈에너지〉</b>
   <b>PBA</b> Pembina Pipeline Corp
-    $53.15 (+1.3%) | $30.9B
+    $52.73 (-0.8%) | $30.7B
   <b>TRGP</b> Targa Resources Corp
-    $320.14 (+1.4%) | $68.7B
+    $318.68 (-0.5%) | $68.3B
 
-🚀 <b>8% 이상 급등 (1종목)</b>
-
-<b>〈기술〉</b>
-  <b>IONQ</b> IonQ Inc
-    $32.05 (+8.4%) | $14.8B
+<b>〈유틸리티〉</b>
+  <b>TLN</b> Talen Energy Corp
+    $437.03 (-1.8%) | $19.0B
 
 
