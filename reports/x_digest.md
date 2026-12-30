@@ -1,62 +1,58 @@
-<!-- updated: 2026-12-30 08:09 -->
-🐦 <b>X 데일리 다이크스트</b> (12/30)
+<!-- updated: 2026-12-31 08:13 -->
+🐦 <b>X 데일리 다이제스트</b> (12/31)
 
 <b>일론 머스크 (@elonmusk)</b>
-💡 X 사용시간 급증: 미국 +37%, 해외 +21% (해외는 인스타 성장의 4배) <a href="https://x.com/elonmusk/status/2137923635918803236">원문</a>
-💡 SpaceX, 달 통신위성망 'Lunarlink' 605기 FCC 승인 신청(달 궤도 288기+이동통신 317기) <a href="https://x.com/elonmusk/status/2137933496748564501">원문</a>
-FSD v15.2.1 연내 롤아웃 예정, 스웨덴 FSD 승인(유럽 15번째국)
+💡 SpaceX·Tesla가 Anthropic 접근 차단했던 건 본인이 "tainted data" 분쟁으로 직접 내린 결정, 며칠 만에 복구됐다고 해명 — Claude 토큰이 Grok 학습데이터의 0.0001%에 불과하다는 Gavin Baker 인용 RT. Tesla-Anthropic 장기 이용계약 체결 언급. <a href="https://x.com/elonmusk/status/2138355391373189364">원문</a>
+NYT를 "Woke Mind Virus" "가장 쓰레기 같은 매체"라며 맹비난, X 성장지표 자랑 RT 다수.
+잡담: 라이트형제·뉴턴 학력, 테슬라 상하이/베를린, FSD 동남아 출시, 아메리카 지분(America's birthright) 캠페인.
+
+<b>샘 올트먼 / 다리오 아모데이 / Anthropic / OpenAI / 마크 저커버그</b>
+글 없음.
 
 <b>Tae Kim (@firstadopter)</b>
-머스크 리더십(엔지니어 비전·채용 능력) 옹호 반박글
-ASML 다룬 책 "Focus: The ASML Way" 극찬 — EUV 기술 복잡성 상세 소개
+💡 NYT가 "Anthropic 스파이웨어 스캔들"은 외면하면서 SpaceX-Anthropic 구건 뉴스는 보도한다며 NYT의 친Anthropic 편향 반복 비판. 새 Waymo(Ojai, 중국산 플랫폼) 품질 저하 체험기 — 구형 재규어 대비 하차 오류·급정거 다수.
 
 <b>Hardik Shah (@AIStockSavvy)</b>
-💡 TSMC 2027 선단공정 가격 5~10% 인상 보도, Coinbase BTIG PT $240→$170 하향
-Ondas $15M 후속수주, Rigetti 인도 108큐비트 양자컴 인도, 머스크 "SpaceX Nvidia 할인 없음" 재확인
+$FRMI Fermi 텍사스텍 부지 임대 갱신, $RIOT 5.73억달러 금융 연장, $SHAZ 9.2억달러 GPU 계약.
 
 <b>dnap (@dnapway)</b>
-Astranis 위성공장 투어(지구정지궤도 위성 제조), 비트코인 '사토시 코인 동결' 두고 내전설(알트코인 아웃퍼폼 전망)
-2026 리캡·2027 전망 팟캐스트 공개
+All-In Podcast 2026 연말 결산 인용 다수: Sacks "Dario/Anthropic이 2026년 승자"(규제포획 비판), Friedberg "RSI가 이미 시작됐다", Chamath "가짜 과학이 가짜 뉴스보다 위험", Calacanis "비트코인이 올해 최대 루저".
 
 <b>Jukan (@jukan05)</b>
-💡 TrendForce 1Q27 메모리전망: DRAM +3~8%, NAND -3~8%(11/19 전망 대비 악화)
-💡 광트랜시버 가격 인상(800G +10%, 1.6T +25~30%), 중국 Moore Threads GPU "GB200 대비 training 6%↑" 주장(의구심)
-Anthropic, SNU 교수 오픈소스툴(Foldseek)로 특허 출원하면서 정작 연구자 Claude 접근은 차단한다는 논란
+💡 SK하이닉스 ASML에서 DUV 스캐너 70억달러 규모 발주(2028년까지). 애플, 삼성 모바일 D램 가격 30% 인상 요구 수용. 2027년 전망: 엔비디아의 오픈소스 프론티어 모델 M&A(Thinking Machines/SSI 인수설), SpaceX-Anthropic 재계약, 동남아 데이터센터 매물 급증(건설비 절반 가격).
 
-<b>First Squawk / FinancialJuice (속보 통합)</b>
-💡 구글 제미나이 소스코드 해킹 유출(Gemini 4 Hydrogen/Carbon), 직원 자격증명 악용, FBI 수사 중 <a href="https://x.com/FirstSquawk/status/2137985405479997598">원문</a>
-💡 S&amp;P500 '데스크로스'(50일선&lt;200일선) 발생, 나스닥100 -0.6%, 반도체지수 -2%
-💡 美 하원, 2/9 AI안전청문회에 머스크·올트먼·아모데이·피차이·저커버그 출석 예정
-💡 구글, 2027년 자체 AI칩 생산량 Nvidia 맞먹을 전망(Reuters)
-美-쿠바 군사충돌 격화(트럼프 아바나항·조선소 공습), 러-우크라 휴전 12/31 개시·포로교환(1,400명)
-北김정은 "ICBM 전략미사일부대 2027.1 전투태세, 한미 핵협의그룹=최대 위협" 발언
-美 10년물 금리 5.06~5.08%로 상승, 1월 금리인상 확률 90% 반영
-비트코인 $48,046(-1.2%), 금 $3,540(-1.5%), WTI $78.75(-1.4%)
+<b>First Squawk / FinancialJuice (속보 종합)</b>
+💡 FOMC 12월 의사록: 거의 전원 추가 금리인상 지지, 2% 인플레 진전 정체, 기술섹터·사이버보안 리스크 하방요인 언급.
+💡 미증시 급락 — 나스닥 -0.88%, S&P -0.84%, 다우 -0.98%. 엔비디아 -2.5%. WTI -3.26%, 브렌트 -2.62%(5일 연속 하락). 금 16개월 최저.
+💡 해커들, Google 침해와 동시에 Anthropic 시스템 침투 시도 — 도난 정황 없음(로이터).
+💡 NYT: SpaceX가 Claude로 Grok 학습, 이에 Anthropic이 SpaceX·Tesla 접근 차단(월 30억달러 컴퓨팅 공급 계약에 영향).
+💡 SK하이닉스 ASML DUV 장비 70억달러 발주 공시.
+오라클, 브로드컴서 160억달러 차입해 OpenAI 할라피뇨 칩 구매 추진. 인텔, 7개월차 스타트업 RosaicLabs 인수 검토설. 스텔란티스, 美 배터리JV 지분 삼성SDI에 매각.
 
 <b>루팡 (@DrNHJ)</b>
-구글 해킹 사고 상세 정리(Gemini 모델 2종 코드 유출, 고객·학습데이터 영향 없음)
-젠틀몬스터 AI안경(삼성·구글 협업) 매출 전년대비 74%↑, 서버DRAM 현물가 하락폭 축소($1,200, -2.8%WoW)
-美국방부, CXMT 블랙리스트 제외(법원 판결 근거)
+💡 사이버보안 2027년 7대 전망(취약점 자동복구, NHI 예산 확대, PQC 전환비용, M&A 가속 등) — $PANW $CRWD $NET $TENB $ANT 언급.
+💡 블룸버그: 중국, 美 반도체 규제에 단계적 보복(희토류·농산물·항공MRO 압박 카드) 전망, 1/2 법안 발효 예정.
+중국 360 저우훙이: AI가 사이버공격 비용·시간 급감시켜 공격 10배 급증 전망. 트럼프-푸틴 통화로 포로 1,404명 교환 합의.
 
 <b>P Equity Research (@pequityresearch)</b>
-💡 Needham: 데이터센터 업체들 2027 조달목표 위해 향후 수개월 내 $23B 부채조달 필요, IPO 파도는 그 이후
-💡 Morgan Stanley: TSMC EUV주문 2027 2배, 2nm 가격 추가 5~10% 인상
-💡 Citi: Anthropic 컴퓨트 조달 구조 $900B(파트너클라우드+뉴로클라우드+SpaceX브릿지+자체) 정리
-Google 2027 AI칩 생산량 Nvidia 추격(Reuters), SpaceX 지상 컴퓨팅 인프라 투자 ~$336B 전망(Evercore)
-Tesla Optimus 생산현황: 주간 700대, 칩공급 10배 부족 — 자체 반도체 생산 계획
+💡 Anthropic 경쟁력 리포트: Claude가 코딩 에이전트 1위(엔지니어 기본 선택), 오픈소스가 저가 유료모델 대체 중, ROI 10x→5x로 압축.
+💡 SemiAnalysis: SpaceX가 사실상 네오클라우드로 변신, GPU를 메가와트당 4,000만~5,000만달러(타 업체 4배)에 대여. Anthropic·Google 계약엔 상호 90일 해지권 존재.
+💡 메모리: DRAM 가격 반토막 돼도 마진 80%대 유지(Micron/Sandisk 85%). 골드만, 사이버보안 시장 2026년 3,080억→2029년 4,300억달러 전망.
+머스크 "Anthropic 차단은 내가 직접 결정" 재확인, OpenAI 하드웨어 VP "자체 팹 건설도 배제 안 해".
 
 <b>북극성 (@PolarisLog)</b>
-💡 DDR5 16G DRAM 현물가 $49.14(ATH대비 -20%), 1Q27 DRAM 3~8%↑·NAND 3~8%↓ 전망
+💡 DDR5 16G 현물가 고점 대비 -21.3% 하락 재개. 반도체 업황 둔화는 이미 주가 반영 중이나 주주환원 정책이 추가 변수 — 메모리 매수는 "3년 이상 버틸 각오" 필요하다는 신중론.
+💡 삼성전자 우선주, 보통주 대비 하락폭 작아 주목 — 금산법 규제로 자사주 매입·소각 시 우선주 비중 확대 가능성, 누적 배당수익률 14.6~25.4% 추정.
+BYD, ADAS(톈선즈옌C) 무상 OTA 업데이트로 300만대 적용 발표.
 
 <b>Nuradu (@NURadu_)</b>
-💡 쿠바 공습에도 방산주 반응 미온적 — Bernstein "체급 작아 단발성, 의회예산 승인이 핵심변수"
-💡 Anthropic 스파이웨어 논란('Umber Finch' 모듈, 개인유저 10% 대상 기기정보 수집, GDPR 위반 신고 확산) <a href="https://x.com/NURadu_/status/2137772795916689429">원문</a>
-OpenAI 2027 매출목표 $44B 차질설, Polymarket IPO확률 60%로 하락
+사이버보안주 단기 과열 우려("반도체 상반기 패턴과 유사"). $BB(블랙베리) QNX 매출 급증 분석(진행률 85%), $UUUU(에너지퓨얼스) 희토류 M&A 희석 리스크(65%), $LPTH 드론광학 수주 폭발·생산능력 병목(70%), $USAR 정부지원금 디폴트 우려(30%) 등 종목 추적 시리즈. 오라클-엔비디아-브로드컴 칩 금융 구조를 "순환출자 버블"로 풍자. 그록이 Anthropic으로 학습했다는 설에 조롱 반응.
+
+<b>개빈 베이커 (@GavinSBaker)</b>
+💡 NYT의 SpaceX-Claude 기사 반박: Claude 토큰은 Grok 학습데이터의 0.0001%에 불과, "복제" 주장과 거리 멀다. <a href="https://x.com/GavinSBaker/status/2138356558606024761">원문</a>
 
 <b>Semiconductor Insider (@SemiconductorsX)</b>
-💡 Deutsche Bank: AI데이터센터 전력 2026년 52GW→2028년 135GW(MS·AMZN 각 20GW, SpaceX 16GW)
-💡 Counterpoint: AI서버 ASIC HBM 수요 2024~2028 35배 전망, SK하이닉스 8-high HBM4E 양산 선두
-💡 한국산 Nvidia RTX5090 밀수출 적발(선전시장 유통), 한국發 공급 전환 우려
-Qualcomm 2026 스마트폰칩 매출 타격(Android -24%, Apple -21%), 삼성 Taylor팹 2nm 엔지니어 채용 가속
+💡 화웨이 2026년 매출 1,500억달러 기록 경신, Ascend AI칩 100만대 이상 출하. SK하이닉스 ASML DUV 70억달러 추가 발주(올해 누적 21조원대). 모바일 D램 1분기 13~21% 인상, NAND/UFS는 하락 — 가격 디커플링 심화. 삼성·SK하이닉스 올해 주가 각각 +47%/+73%이나 6월 고점 대비 -50%/-60%. 인텔, RosaicLabs 인수 검토설.
 
-그 외: 글 없음 — 샘 올트먼, 다리오 아모데이, Anthropic, OpenAI, 마크 저커버그, Market Feed, 개빈 베이커, 안드레 카파시
+<b>안드레 카파시(@karpathy) / Market Feed</b>
+글 없음.
