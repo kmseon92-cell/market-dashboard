@@ -34,18 +34,12 @@
       "price": 17.69,
       "change": 0.87,
       "pct": 5.17
-    },
-    "^TWII": {
-      "price": 38835.27,
-      "change": -240.64,
-      "pct": -0.6158,
-      "as_of": "2026-12-31",
-      "time": "13:33:00",
-      "fetched_at": "2027-01-01T10:28:56+09:00"
     }
   },
-  "errors": [],
-  "fetched_at": "2027-01-01T10:28:56+09:00",
+  "errors": [
+    "^TWII: twse: JSONDecodeError: Expecting value: line 22 column 1 (char 21)"
+  ],
+  "fetched_at": "2027-01-01T10:33:59+09:00",
   "jpy_carry": {
     "peak_3mo": 162.97,
     "warn_level": 158.08,
